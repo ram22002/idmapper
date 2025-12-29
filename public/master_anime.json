@@ -44320,7 +44320,7 @@
     "tmdb_show_id": 35790,
     "tvdb_id": 70668,
     "tvdb_mappings": {
-      "s4": ""
+      "s4": "e1-e22"
     }
   },
   {
@@ -93364,7 +93364,10 @@
     "notify.moe_id": "bgSsN0h4g",
     "animecountdown_id": 2747908,
     "simkl_id": 2747908,
-    "anilist_id": 159981
+    "anilist_id": 159981,
+    "imdb_id": "tt38046507",
+    "tmdb_show_id": 301864,
+    "tvdb_id": 461868
   },
   {
     "mal_id": 56020,
@@ -169074,7 +169077,9 @@
     "animecountdown_id": 2648132,
     "tmdb_show_id": 278378,
     "tvdb_id": 457325,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "MOVIE",
@@ -185937,9 +185942,7 @@
     "animecountdown_id": 39467,
     "tmdb_show_id": 35583,
     "tvdb_id": 79104,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "thetvdb_id": 79103,
@@ -330441,7 +330444,10 @@
     "notify.moe_id": "npeZeV1HR",
     "animecountdown_id": 2754332,
     "simkl_id": 2754332,
-    "anilist_id": 190569
+    "anilist_id": 190569,
+    "imdb_id": "tt39281887",
+    "tmdb_show_id": 288971,
+    "tvdb_id": 462561
   },
   {
     "anisearch_id": 9500,
