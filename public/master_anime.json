@@ -104944,7 +104944,7 @@
     "livechart_id": 13058,
     "anime-planet_id": "is-the-order-a-rabbit-new",
     "anisearch_id": 20226,
-    "anidb_id": 19188,
+    "anidb_id": 19792,
     "mal_id": 61115,
     "type": "SPECIAL",
     "notify.moe_id": "AZfWqXtHg",
@@ -251622,6 +251622,7 @@
   {
     "type": "TV",
     "anilist_id": 204466,
+    "anidb_id": 19782,
     "mal_id": 63150
   },
   {
@@ -254101,7 +254102,8 @@
   {
     "mal_id": 62039,
     "type": "UNKNOWN",
-    "anilist_id": 194207
+    "anilist_id": 194207,
+    "anidb_id": 19789
   },
   {
     "type": "TV"
@@ -271651,7 +271653,8 @@
   },
   {
     "type": "SPECIAL",
-    "anilist_id": 113347
+    "anilist_id": 113347,
+    "mal_id": 63179
   },
   {
     "thetvdb_id": 289908,
