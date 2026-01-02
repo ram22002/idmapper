@@ -10236,7 +10236,9 @@
     "notify.moe_id": "Q1A3cKmmg",
     "animecountdown_id": 39823,
     "simkl_id": 39823,
-    "anilist_id": 6077
+    "anilist_id": 6077,
+    "imdb_id": "tt31471290",
+    "tmdb_show_id": 201092
   },
   {
     "anime-planet_id": "akubi-neko",
@@ -17073,7 +17075,8 @@
     "type": "ONA",
     "animecountdown_id": 2953774,
     "simkl_id": 2953774,
-    "anilist_id": 199432
+    "anilist_id": 199432,
+    "tmdb_show_id": 275987
   },
   {
     "anime-planet_id": "ao-shi-jiu-chong-tian",
@@ -24833,7 +24836,8 @@
     "anidb_id": 19761,
     "mal_id": 62703,
     "type": "ONA",
-    "anilist_id": 195877
+    "anilist_id": 195877,
+    "tmdb_show_id": 213791
   },
   {
     "anime-planet_id": "hundred-refining-soaring-record",
@@ -42525,7 +42529,8 @@
     "notify.moe_id": "XriGpKmmg",
     "animecountdown_id": 36346,
     "simkl_id": 36346,
-    "anilist_id": 9447
+    "anilist_id": 9447,
+    "tmdb_movie_id": 73785
   },
   {
     "kitsu_id": 44244,
@@ -55833,7 +55838,8 @@
     "anisearch_id": 21062,
     "anidb_id": 19757,
     "type": "UNKNOWN",
-    "anilist_id": 203651
+    "anilist_id": 203651,
+    "mal_id": 63066
   },
   {
     "anime-planet_id": "code-geass-hoshi-oi-no-asparu",
@@ -85971,7 +85977,7 @@
   },
   {
     "thetvdb_id": 269319,
-    "imdb_id": "tt2904426",
+    "imdb_id": "tt15535882",
     "anisearch_id": 9849,
     "themoviedb_id": 63576,
     "kitsu_id": 8831,
@@ -98731,6 +98737,7 @@
     "animecountdown_id": 590171,
     "simkl_id": 590171,
     "anilist_id": 21845,
+    "imdb_id": "tt15500204",
     "tvdb_id": 259863,
     "tvdb_mappings": {
       "s7": "e3"
@@ -128103,9 +128110,11 @@
     "thetvdb_id": 79156,
     "imdb_id": [
       "tt0091211",
+      "tt1842364",
       "tt1966447",
       "tt1966448",
-      "tt1966449"
+      "tt1966449",
+      "tt1966450"
     ],
     "anisearch_id": 3053,
     "themoviedb_id": 56387,
@@ -149495,7 +149504,8 @@
     "notify.moe_id": "YXYTVby7R",
     "animecountdown_id": 1986524,
     "simkl_id": 1986524,
-    "anilist_id": 141869
+    "anilist_id": 141869,
+    "tmdb_show_id": 198002
   },
   {
     "anime-planet_id": "word-of-honor-ii",
@@ -197468,7 +197478,10 @@
     "anisearch_id": 15130,
     "themoviedb_id": 94523,
     "kitsu_id": 43090,
-    "mal_id": 41530,
+    "mal_id": [
+      41530,
+      49848
+    ],
     "type": "TV",
     "notify.moe_id": "iCgP8OCWg",
     "simkl_id": 1306641,
@@ -256330,7 +256343,8 @@
     "notify.moe_id": "TWcktFmiR",
     "animecountdown_id": 49946,
     "simkl_id": 49946,
-    "anilist_id": 7709
+    "anilist_id": 7709,
+    "imdb_id": "tt39168576"
   },
   {
     "anime-planet_id": "penguin-bouya-lulu-to-kiki",
@@ -303426,7 +303440,7 @@
   },
   {
     "thetvdb_id": 79071,
-    "imdb_id": "tt0315008",
+    "imdb_id": "tt13281798",
     "anisearch_id": 4080,
     "themoviedb_id": 43017,
     "kitsu_id": 1723,
@@ -370606,7 +370620,8 @@
     "notify.moe_id": "YhHW5P44g",
     "animecountdown_id": 2070510,
     "simkl_id": 2070510,
-    "anilist_id": 137704
+    "anilist_id": 137704,
+    "tmdb_show_id": 211661
   },
   {
     "anime-planet_id": "xing-yuan-zhi-jing",
