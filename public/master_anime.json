@@ -17211,6 +17211,8 @@
     "type": "SPECIAL",
     "notify.moe_id": "mB-jcFimg",
     "anilist_id": 5578,
+    "imdb_id": "tt10135034",
+    "tmdb_movie_id": 1136667,
     "tvdb_id": 72454,
     "tvdb_mappings": {
       "s0": "e44-e50"
@@ -29121,7 +29123,9 @@
     "notify.moe_id": "uSCWpKimg",
     "animecountdown_id": 39236,
     "simkl_id": 39236,
-    "anilist_id": 9346
+    "anilist_id": 9346,
+    "imdb_id": "tt34582240",
+    "tmdb_show_id": 125338
   },
   {
     "livechart_id": 1408,
@@ -29168,7 +29172,8 @@
     "notify.moe_id": "yMnStFmiR",
     "animecountdown_id": 40812,
     "simkl_id": 40812,
-    "anilist_id": 11017
+    "anilist_id": 11017,
+    "imdb_id": "tt37496302"
   },
   {
     "livechart_id": 10085,
@@ -29240,7 +29245,9 @@
     "notify.moe_id": "9FZgtKmmg",
     "animecountdown_id": 36454,
     "simkl_id": 36454,
-    "anilist_id": 6901
+    "anilist_id": 6901,
+    "imdb_id": "tt27028526",
+    "tmdb_show_id": 121800
   },
   {
     "livechart_id": 7612,
@@ -115104,7 +115111,7 @@
   },
   {
     "thetvdb_id": 73670,
-    "imdb_id": "tt0482107",
+    "imdb_id": "tt3508302",
     "anisearch_id": 1150,
     "themoviedb_id": 27757,
     "kitsu_id": 1870,
@@ -115116,6 +115123,7 @@
     "anime-planet_id": "boys-before-flowers-the-movie",
     "anidb_id": 1249,
     "animecountdown_id": 37219,
+    "tmdb_movie_id": 411273,
     "tmdb_show_id": 27757,
     "tvdb_id": 73670,
     "tvdb_mappings": {
@@ -174594,7 +174602,7 @@
   },
   {
     "thetvdb_id": 79544,
-    "imdb_id": "tt0115234",
+    "imdb_id": "tt20419000",
     "anisearch_id": 3339,
     "themoviedb_id": 25722,
     "kitsu_id": 2997,
@@ -174607,6 +174615,7 @@
     "anime-planet_id": "kodocha-ova",
     "anidb_id": 2905,
     "animecountdown_id": 38501,
+    "tmdb_movie_id": 357673,
     "tmdb_show_id": 25722,
     "tvdb_id": 79544,
     "tvdb_mappings": {
@@ -222568,6 +222577,8 @@
     "animecountdown_id": 1122919,
     "simkl_id": 1122919,
     "anilist_id": 116793,
+    "imdb_id": "tt13022842",
+    "tmdb_show_id": 217857,
     "tvdb_id": 128411,
     "tvdb_mappings": {
       "s3": "e1-e25"
@@ -304189,7 +304200,8 @@
   },
   {
     "type": "OVA",
-    "anilist_id": 202387
+    "anilist_id": 202387,
+    "mal_id": 33199
   },
   {
     "anime-planet_id": "shounen-ashibe",
