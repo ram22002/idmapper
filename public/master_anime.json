@@ -49523,9 +49523,7 @@
     "animecountdown_id": 872875,
     "tmdb_show_id": 42698,
     "tvdb_id": 80113,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "anime-planet_id": "chikyuu-sos-sore-ike-kororin",
@@ -107155,6 +107153,7 @@
     "animecountdown_id": 2817572,
     "simkl_id": 2817572,
     "anilist_id": 197731,
+    "imdb_id": "tt38976904",
     "tmdb_show_id": 305163,
     "tvdb_id": 464977,
     "tvdb_mappings": {
@@ -115825,6 +115824,7 @@
     "animecountdown_id": 2468448,
     "simkl_id": 2468448,
     "anilist_id": 177580,
+    "imdb_id": "tt38646611",
     "tmdb_show_id": 254492,
     "tvdb_id": 450072,
     "tvdb_mappings": {
@@ -150198,7 +150198,8 @@
     "anisearch_id": 18806,
     "mal_id": 56640,
     "type": "MOVIE",
-    "anilist_id": 191370
+    "anilist_id": 191370,
+    "anidb_id": 19800
   },
   {
     "imdb_id": "tt0382114",
@@ -152781,9 +152782,7 @@
     "anilist_id": 194884,
     "tmdb_show_id": 83121,
     "tvdb_id": 354198,
-    "tvdb_mappings": {
-      "s0": "e15-"
-    }
+    "tvdb_mappings": {}
   },
   {
     "thetvdb_id": 354198,
@@ -172886,6 +172885,7 @@
     "animecountdown_id": 2677074,
     "simkl_id": 2677074,
     "anilist_id": 185993,
+    "imdb_id": "tt38978132",
     "tmdb_show_id": 281161,
     "tvdb_id": 458508,
     "tvdb_mappings": {
@@ -186105,7 +186105,9 @@
     "animecountdown_id": 39467,
     "tmdb_show_id": 35583,
     "tvdb_id": 79104,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "thetvdb_id": 79103,
@@ -202507,6 +202509,7 @@
     "animecountdown_id": 2694464,
     "simkl_id": 2694464,
     "anilist_id": 186333,
+    "imdb_id": "tt38646949",
     "tmdb_show_id": 282946,
     "tvdb_id": 459339,
     "tvdb_mappings": {
@@ -219429,7 +219432,7 @@
     "tmdb_show_id": 262453,
     "tvdb_id": 468582,
     "tvdb_mappings": {
-      "s1": "e1-e16"
+      "s1": ""
     }
   },
   {
@@ -245973,7 +245976,7 @@
     "tmdb_show_id": 63926,
     "tvdb_id": 293088,
     "tvdb_mappings": {
-      "s3": ""
+      "s3": "e1-e12"
     }
   },
   {
@@ -383973,9 +383976,7 @@
     "imdb_id": "tt36290183",
     "tmdb_show_id": 284432,
     "tvdb_id": 461513,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "anime-planet_id": "gaogaigar-project-z",
@@ -384224,7 +384225,7 @@
     "tmdb_show_id": 249907,
     "tvdb_id": 437266,
     "tvdb_mappings": {
-      "s1": "e1-e12"
+      "s1": ""
     }
   },
   {
