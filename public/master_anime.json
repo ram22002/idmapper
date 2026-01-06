@@ -128336,7 +128336,9 @@
     "anisearch_id": 21064,
     "mal_id": 62987,
     "type": "TV",
-    "anilist_id": 198720
+    "anilist_id": 198720,
+    "tmdb_show_id": 310026,
+    "tvdb_id": 468079
   },
   {
     "livechart_id": 6822,
@@ -137897,7 +137899,12 @@
     "notify.moe_id": "ubXfo4YSg",
     "animecountdown_id": 2454266,
     "simkl_id": 2454266,
-    "anilist_id": 177385
+    "anilist_id": 177385,
+    "tmdb_show_id": 253476,
+    "tvdb_id": 449723,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "anisearch_id": 20349,
@@ -215650,7 +215657,11 @@
     "animecountdown_id": 2497528,
     "simkl_id": 2497528,
     "anilist_id": 141862,
-    "tmdb_show_id": 241594
+    "tmdb_show_id": 241594,
+    "tvdb_id": 443791,
+    "tvdb_mappings": {
+      "s1": "e1-e12"
+    }
   },
   {
     "type": "OVA"
