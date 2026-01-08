@@ -225,6 +225,7 @@
     "animecountdown_id": 2765276,
     "simkl_id": 2765276,
     "anilist_id": 191718,
+    "imdb_id": "tt37901124",
     "tmdb_show_id": 285357,
     "tvdb_id": 463013,
     "tvdb_mappings": {
@@ -2158,6 +2159,7 @@
     "animecountdown_id": 2773404,
     "simkl_id": 2773404,
     "anilist_id": 192261,
+    "imdb_id": "tt38647627",
     "tmdb_show_id": 290667,
     "tvdb_id": 463334,
     "tvdb_mappings": {
@@ -19674,6 +19676,7 @@
     "animecountdown_id": 2628720,
     "simkl_id": 2628720,
     "anilist_id": 183984,
+    "imdb_id": "tt38798044",
     "tmdb_show_id": 276110,
     "tvdb_id": 456392,
     "tvdb_mappings": {
@@ -63688,6 +63691,7 @@
     "animecountdown_id": 2469920,
     "simkl_id": 2469920,
     "anilist_id": 177679,
+    "imdb_id": "tt38980285",
     "tmdb_show_id": 255064,
     "tvdb_id": 450282,
     "tvdb_mappings": {
@@ -120351,6 +120355,7 @@
     "animecountdown_id": 2653360,
     "simkl_id": 2653360,
     "anilist_id": 185262,
+    "imdb_id": "tt38646634",
     "tmdb_show_id": 280049,
     "tvdb_id": 457532,
     "tvdb_mappings": {
@@ -126572,8 +126577,7 @@
   {
     "anisearch_id": 21116,
     "type": "ONA",
-    "anilist_id": 203472,
-    "mal_id": 63200
+    "anilist_id": 203472
   },
   {
     "kitsu_id": 12981,
@@ -137900,6 +137904,7 @@
     "animecountdown_id": 2454266,
     "simkl_id": 2454266,
     "anilist_id": 177385,
+    "imdb_id": "tt32336365",
     "tmdb_show_id": 253476,
     "tvdb_id": 449723,
     "tvdb_mappings": {
@@ -141681,6 +141686,7 @@
     "animecountdown_id": 2850468,
     "simkl_id": 2850468,
     "anilist_id": 183661,
+    "imdb_id": "tt38652044",
     "tmdb_show_id": 284495,
     "tvdb_id": 456099,
     "tvdb_mappings": {
@@ -171717,7 +171723,10 @@
     "anilist_id": 194028,
     "imdb_id": "tt37196939",
     "tmdb_show_id": 293144,
-    "tvdb_id": 464460
+    "tvdb_id": 464460,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "anisearch_id": 20631,
@@ -205236,6 +205245,7 @@
     "animecountdown_id": 2817570,
     "simkl_id": 2817570,
     "anilist_id": 194742,
+    "imdb_id": "tt38969275",
     "tmdb_show_id": 294280,
     "tvdb_id": 464963,
     "tvdb_mappings": {
@@ -208077,6 +208087,7 @@
     "animecountdown_id": 2734536,
     "simkl_id": 2734536,
     "anilist_id": 187942,
+    "imdb_id": "tt38980445",
     "tmdb_show_id": 285933,
     "tvdb_id": 461472,
     "tvdb_mappings": {
@@ -251851,7 +251862,6 @@
   {
     "type": "TV",
     "anilist_id": 204466,
-    "anidb_id": 19782,
     "mal_id": 63150
   },
   {
@@ -295035,7 +295045,8 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 199436
+    "anilist_id": 199436,
+    "mal_id": 60574
   },
   {
     "anime-planet_id": "the-land-of-miracles",
@@ -296378,6 +296389,7 @@
     "animecountdown_id": 2561884,
     "simkl_id": 2561884,
     "anilist_id": 180746,
+    "imdb_id": "tt33309549",
     "tmdb_show_id": 263330,
     "tvdb_id": 453992,
     "tvdb_mappings": {
@@ -354308,7 +354320,9 @@
     "animecountdown_id": 2832388,
     "simkl_id": 2832388,
     "anilist_id": 195787,
-    "imdb_id": "tt37542850"
+    "imdb_id": "tt37542850",
+    "tmdb_show_id": 295752,
+    "tvdb_id": 465675
   },
   {
     "mal_id": 58496,
@@ -378037,6 +378051,7 @@
     "animecountdown_id": 2808582,
     "simkl_id": 2808582,
     "anilist_id": 194318,
+    "imdb_id": "tt37532599",
     "tmdb_show_id": 293629,
     "tvdb_id": 464693,
     "tvdb_mappings": {
@@ -387789,7 +387804,9 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 199366
+    "anilist_id": 199366,
+    "anidb_id": 19804,
+    "mal_id": 60569
   },
   {
     "anime-planet_id": "zhongguo-xiongmao",
