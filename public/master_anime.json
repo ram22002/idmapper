@@ -50849,9 +50849,10 @@
     "livechart_id": 13444,
     "anisearch_id": 21128,
     "kitsu_id": 50409,
-    "mal_id": 63144,
+    "mal_id": 63261,
     "type": "TV",
-    "anilist_id": 204432
+    "anilist_id": 204432,
+    "anidb_id": 19813
   },
   {
     "type": "TV"
@@ -63498,6 +63499,7 @@
     "animecountdown_id": 2583088,
     "simkl_id": 2583088,
     "anilist_id": 181443,
+    "imdb_id": "tt38646055",
     "tmdb_show_id": 271609,
     "tvdb_id": 454526,
     "tvdb_mappings": {
@@ -64491,6 +64493,7 @@
     "animecountdown_id": 2734534,
     "simkl_id": 2734534,
     "anilist_id": 187901,
+    "imdb_id": "tt37533007",
     "tmdb_show_id": 286291,
     "tvdb_id": 461423,
     "tvdb_mappings": {
@@ -82781,6 +82784,7 @@
     "animecountdown_id": 2613910,
     "simkl_id": 2613910,
     "anilist_id": 183270,
+    "imdb_id": "tt38647635",
     "tmdb_show_id": 283891,
     "tvdb_id": 455709,
     "tvdb_mappings": {
@@ -136330,7 +136334,7 @@
   },
   {
     "thetvdb_id": 282059,
-    "imdb_id": "tt3803820",
+    "imdb_id": "tt32149718",
     "anisearch_id": 12229,
     "themoviedb_id": 67627,
     "kitsu_id": 13293,
@@ -241838,6 +241842,7 @@
     "animecountdown_id": 2604450,
     "simkl_id": 2604450,
     "anilist_id": 182771,
+    "imdb_id": "tt36632066",
     "tmdb_show_id": 274141,
     "tvdb_id": 455309,
     "tvdb_mappings": {
@@ -264992,7 +264997,7 @@
   },
   {
     "thetvdb_id": 255925,
-    "imdb_id": "tt2019541",
+    "imdb_id": "tt28821252",
     "anisearch_id": 8332,
     "themoviedb_id": 108906,
     "kitsu_id": 7618,
@@ -298063,7 +298068,7 @@
   },
   {
     "thetvdb_id": 79658,
-    "imdb_id": null,
+    "imdb_id": "tt0864942",
     "anisearch_id": 2960,
     "themoviedb_id": 37558,
     "kitsu_id": 850,
@@ -327836,7 +327841,8 @@
     "notify.moe_id": "PG8ucFimR",
     "animecountdown_id": 39678,
     "simkl_id": 39678,
-    "anilist_id": 4427
+    "anilist_id": 4427,
+    "imdb_id": "tt0254053"
   },
   {
     "livechart_id": 11869,
@@ -327849,7 +327855,8 @@
     "notify.moe_id": "KURcpKiig",
     "animecountdown_id": 44654,
     "simkl_id": 44654,
-    "anilist_id": 16728
+    "anilist_id": 16728,
+    "imdb_id": "tt0399724"
   },
   {
     "type": "TV"
