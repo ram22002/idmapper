@@ -46344,6 +46344,7 @@
     "animecountdown_id": 2660008,
     "simkl_id": 2660008,
     "anilist_id": 185514,
+    "imdb_id": "tt37137805",
     "tmdb_show_id": 284444,
     "tvdb_id": 457766,
     "tvdb_mappings": {
@@ -48197,7 +48198,9 @@
     "notify.moe_id": "3WlXtFmmg",
     "animecountdown_id": 508618,
     "simkl_id": 508618,
-    "anilist_id": 21267
+    "anilist_id": 21267,
+    "imdb_id": "tt5462882",
+    "tmdb_movie_id": 411614
   },
   {
     "anime-planet_id": "chibi-maruko-chan-no-konna-nori-kata-abunai-yo",
@@ -124742,6 +124745,7 @@
     "animecountdown_id": 2905684,
     "simkl_id": 2905684,
     "anilist_id": 200556,
+    "imdb_id": "tt38711470",
     "tmdb_show_id": 308142,
     "tvdb_id": 469342,
     "tvdb_mappings": {
@@ -146659,7 +146663,8 @@
     "anime-planet_id": "jin-roh-the-wolf-brigade",
     "anidb_id": 83,
     "animecountdown_id": 39098,
-    "tmdb_movie_id": 823
+    "tmdb_movie_id": 823,
+    "tvdb_id": 144171
   },
   {
     "anime-planet_id": "jin-america-we-are-all-right",
@@ -214563,6 +214568,7 @@
     "animecountdown_id": 40288,
     "simkl_id": 40288,
     "anilist_id": 3345,
+    "imdb_id": "tt4295746",
     "tmdb_show_id": 124358,
     "tvdb_id": 379972,
     "tvdb_mappings": {
@@ -327842,7 +327848,8 @@
     "animecountdown_id": 39678,
     "simkl_id": 39678,
     "anilist_id": 4427,
-    "imdb_id": "tt0254053"
+    "imdb_id": "tt0254053",
+    "tmdb_show_id": 209061
   },
   {
     "livechart_id": 11869,
@@ -327856,7 +327863,8 @@
     "animecountdown_id": 44654,
     "simkl_id": 44654,
     "anilist_id": 16728,
-    "imdb_id": "tt0399724"
+    "imdb_id": "tt0399724",
+    "tmdb_movie_id": 774593
   },
   {
     "type": "TV"
@@ -342565,7 +342573,8 @@
     "notify.moe_id": "LRiatFmiR",
     "animecountdown_id": 39278,
     "simkl_id": 39278,
-    "anilist_id": 20233
+    "anilist_id": 20233,
+    "tmdb_show_id": 204533
   },
   {
     "anime-planet_id": "tonari-no-tokoro",
@@ -345281,6 +345290,7 @@
     "animecountdown_id": 2647204,
     "simkl_id": 2647204,
     "anilist_id": 185039,
+    "imdb_id": "tt38647911",
     "tmdb_show_id": 278271,
     "tvdb_id": 457201,
     "tvdb_mappings": {
