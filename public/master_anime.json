@@ -146858,6 +146858,7 @@
     "animecountdown_id": 2875714,
     "simkl_id": 2875714,
     "anilist_id": 198374,
+    "imdb_id": "tt38646016",
     "tmdb_show_id": 303434,
     "tvdb_id": 467839,
     "tvdb_mappings": {
@@ -153472,7 +153473,8 @@
     "kitsu_id": 50324,
     "mal_id": 60586,
     "type": "ONA",
-    "anilist_id": 198695
+    "anilist_id": 198695,
+    "anidb_id": 19820
   },
   {
     "type": "TV"
@@ -232869,6 +232871,7 @@
     "anime-planet_id": "nekopara",
     "anidb_id": 12622,
     "animecountdown_id": 642041,
+    "tmdb_movie_id": 532414,
     "tmdb_show_id": 95317,
     "tvdb_id": 335088,
     "tvdb_mappings": {
@@ -243648,6 +243651,7 @@
     "animecountdown_id": 2761708,
     "simkl_id": 2761708,
     "anilist_id": 191205,
+    "imdb_id": "tt38977386",
     "tmdb_show_id": 288589,
     "tvdb_id": 462789,
     "tvdb_mappings": {
@@ -292838,7 +292842,7 @@
   },
   {
     "thetvdb_id": 81608,
-    "imdb_id": null,
+    "imdb_id": "tt6862076",
     "anisearch_id": 1660,
     "themoviedb_id": 36666,
     "kitsu_id": 538,
@@ -331555,6 +331559,7 @@
     "mal_id": 61207,
     "type": "TV",
     "anilist_id": 187941,
+    "imdb_id": "tt38940229",
     "tmdb_show_id": 285291,
     "tvdb_id": 461466,
     "tvdb_mappings": {
