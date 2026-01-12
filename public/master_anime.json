@@ -10734,6 +10734,7 @@
     "animecountdown_id": 2851682,
     "simkl_id": 2851682,
     "anilist_id": 195518,
+    "imdb_id": "tt38179614",
     "tmdb_show_id": 295483,
     "tvdb_id": 465498,
     "tvdb_mappings": {
@@ -44366,7 +44367,7 @@
     "tmdb_show_id": 35790,
     "tvdb_id": 70668,
     "tvdb_mappings": {
-      "s4": "e1-e22"
+      "s4": ""
     }
   },
   {
@@ -82129,7 +82130,7 @@
     "tmdb_show_id": 88046,
     "tvdb_id": 355480,
     "tvdb_mappings": {
-      "s3": "e13-"
+      "s3": "e13-e25"
     }
   },
   {
@@ -106229,9 +106230,7 @@
     "anilist_id": 166521,
     "tmdb_show_id": 76757,
     "tvdb_id": 338455,
-    "tvdb_mappings": {
-      "s5": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "livechart_id": 13245,
@@ -125787,6 +125786,7 @@
     "animecountdown_id": 2725712,
     "simkl_id": 2725712,
     "anilist_id": 187062,
+    "imdb_id": "tt38646977",
     "tmdb_show_id": 284969,
     "tvdb_id": 460693,
     "tvdb_mappings": {
@@ -149732,7 +149732,7 @@
     "tmdb_show_id": 102177,
     "tvdb_id": 198501,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e3"
     }
   },
   {
@@ -152805,7 +152805,9 @@
     "anilist_id": 194884,
     "tmdb_show_id": 83121,
     "tvdb_id": 354198,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s0": "e15-e16"
+    }
   },
   {
     "thetvdb_id": 354198,
@@ -156589,7 +156591,12 @@
     "type": "TV",
     "animecountdown_id": 2734212,
     "simkl_id": 2734212,
-    "anilist_id": 187869
+    "anilist_id": 187869,
+    "tmdb_show_id": 283905,
+    "tvdb_id": 461374,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "anime-planet_id": "kamiina-botan-yoeru-sugata-wa-yuri-no-hana-concept-movie",
@@ -161363,6 +161370,7 @@
     "animecountdown_id": 2625626,
     "simkl_id": 2625626,
     "anilist_id": 183660,
+    "imdb_id": "tt38631545",
     "tmdb_show_id": 275902,
     "tvdb_id": 456159,
     "tvdb_mappings": {
@@ -178018,7 +178026,10 @@
     "notify.moe_id": "tJZFPzKHR",
     "animecountdown_id": 2701194,
     "simkl_id": 2701194,
-    "anilist_id": 186497
+    "anilist_id": 186497,
+    "imdb_id": "tt39123061",
+    "tmdb_show_id": 283428,
+    "tvdb_id": 459627
   },
   {
     "anime-planet_id": "koori-no-kuni-no-misuke",
@@ -211699,7 +211710,9 @@
     "type": "TV",
     "animecountdown_id": 2948532,
     "simkl_id": 2948532,
-    "anilist_id": 202957
+    "anilist_id": 202957,
+    "imdb_id": "tt39047437",
+    "tmdb_show_id": 306721
   },
   {
     "livechart_id": 7198,
@@ -215682,7 +215695,7 @@
     "tmdb_show_id": 241594,
     "tvdb_id": 443791,
     "tvdb_mappings": {
-      "s1": "e1-e12"
+      "s1": ""
     }
   },
   {
@@ -250394,6 +250407,7 @@
     "type": "TV",
     "notify.moe_id": "ZMVdhKimg",
     "anilist_id": 100790,
+    "anidb_id": 15429,
     "tvdb_id": 358138,
     "tvdb_mappings": {
       "s1": "e1-e10"
@@ -282192,7 +282206,9 @@
     "type": "MOVIE",
     "animecountdown_id": 2735412,
     "simkl_id": 2735412,
-    "anilist_id": 188035
+    "anilist_id": 188035,
+    "imdb_id": "tt39123182",
+    "tmdb_movie_id": 1449433
   },
   {
     "kitsu_id": 49971,
@@ -342911,7 +342927,10 @@
     "anilist_id": 147105,
     "imdb_id": "tt32550889",
     "tmdb_show_id": 196950,
-    "tvdb_id": 418666
+    "tvdb_id": 418666,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "thetvdb_id": 153051,
@@ -355471,6 +355490,7 @@
     "animecountdown_id": 2777142,
     "simkl_id": 2777142,
     "anilist_id": 192507,
+    "imdb_id": "tt37246098",
     "tmdb_show_id": 287591,
     "tvdb_id": 463481,
     "tvdb_mappings": {
@@ -384023,7 +384043,9 @@
     "imdb_id": "tt36290183",
     "tmdb_show_id": 284432,
     "tvdb_id": 461513,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "anime-planet_id": "gaogaigar-project-z",
