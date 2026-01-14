@@ -350,6 +350,7 @@
     "mal_id": 62521,
     "type": "TV",
     "anilist_id": 199005,
+    "anidb_id": 19565,
     "imdb_id": "tt38581442",
     "tmdb_show_id": 302233,
     "tvdb_id": 467330
@@ -27551,7 +27552,8 @@
   },
   {
     "type": "MOVIE",
-    "anilist_id": 197543
+    "anilist_id": 197543,
+    "mal_id": 62270
   },
   {
     "livechart_id": 13275,
@@ -36060,7 +36062,6 @@
     "animecountdown_id": 2170470,
     "simkl_id": 2170470,
     "anilist_id": 165253,
-    "imdb_id": "tt32561659",
     "tmdb_movie_id": 1129610,
     "tvdb_id": 413522,
     "tvdb_mappings": {
@@ -44733,7 +44734,8 @@
     "anisearch_id": 21105,
     "mal_id": 62649,
     "type": "TV",
-    "anilist_id": 203296
+    "anilist_id": 203296,
+    "anidb_id": 19780
   },
   {
     "livechart_id": 11775,
@@ -50853,7 +50855,7 @@
     "livechart_id": 13444,
     "anisearch_id": 21128,
     "kitsu_id": 50409,
-    "mal_id": 63261,
+    "mal_id": 63144,
     "type": "TV",
     "anilist_id": 204432,
     "anidb_id": 19813
@@ -126585,7 +126587,8 @@
   {
     "anisearch_id": 21116,
     "type": "ONA",
-    "anilist_id": 203472
+    "anilist_id": 203472,
+    "mal_id": 63200
   },
   {
     "kitsu_id": 12981,
@@ -244044,7 +244047,8 @@
     "kitsu_id": 50353,
     "mal_id": 62864,
     "type": "TV",
-    "anilist_id": 202419
+    "anilist_id": 202419,
+    "anidb_id": 19821
   },
   {
     "mal_id": 62463,
@@ -250408,8 +250412,9 @@
     "type": "TV",
     "notify.moe_id": "ZMVdhKimg",
     "anilist_id": 100790,
-    "anidb_id": 13203,
+    "anidb_id": 16946,
     "imdb_id": "tt14209702",
+    "tmdb_show_id": 96117,
     "tvdb_id": 358138,
     "tvdb_mappings": {
       "s1": "e1-e10"
@@ -346616,6 +346621,7 @@
     "animecountdown_id": 2125712,
     "simkl_id": 2125712,
     "anilist_id": 163144,
+    "imdb_id": "tt36294552",
     "tmdb_show_id": 204266,
     "tvdb_id": 421378,
     "tvdb_mappings": {
@@ -374069,7 +374075,8 @@
     "kitsu_id": 50390,
     "mal_id": 63087,
     "type": "TV",
-    "anilist_id": 203939
+    "anilist_id": 203939,
+    "anidb_id": 19825
   },
   {
     "thetvdb_id": 271591,
@@ -376389,7 +376396,8 @@
     "kitsu_id": 50237,
     "mal_id": 62246,
     "type": "ONA",
-    "anilist_id": 198749
+    "anilist_id": 198749,
+    "anidb_id": 19808
   },
   {
     "anime-planet_id": "hitori-no-shita-the-outcast-recap",
