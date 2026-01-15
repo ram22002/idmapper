@@ -106232,7 +106232,9 @@
     "anilist_id": 166521,
     "tmdb_show_id": 76757,
     "tvdb_id": 338455,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s5": "e1-e13"
+    }
   },
   {
     "livechart_id": 13245,
@@ -264942,7 +264944,7 @@
   },
   {
     "thetvdb_id": 255925,
-    "imdb_id": "tt2019541",
+    "imdb_id": "tt16757068",
     "anisearch_id": 9409,
     "themoviedb_id": 108906,
     "kitsu_id": 8287,
@@ -264955,6 +264957,7 @@
     "anime-planet_id": "pretty-rhythm-all-stars-selection-prism-show-best-ten-movie",
     "anidb_id": 10353,
     "animecountdown_id": 45986,
+    "tmdb_movie_id": 568641,
     "tmdb_show_id": 108906,
     "tvdb_id": 255925,
     "tvdb_mappings": {
