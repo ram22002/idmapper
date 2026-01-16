@@ -104880,7 +104880,8 @@
     "simkl_id": 36469,
     "anilist_id": 3433,
     "imdb_id": "tt3893962",
-    "tmdb_show_id": 116086
+    "tmdb_show_id": 116086,
+    "tvdb_id": 354084
   },
   {
     "livechart_id": 9077,
@@ -134265,7 +134266,10 @@
     "anisearch_id": 18495,
     "anidb_id": 17684,
     "kitsu_id": 46667,
-    "mal_id": 53426,
+    "mal_id": [
+      53426,
+      56743
+    ],
     "type": "TV",
     "notify.moe_id": "dlVqrPDVg",
     "animecountdown_id": 2020844,
@@ -134280,7 +134284,10 @@
     "anisearch_id": 19478,
     "themoviedb_id": 221165,
     "kitsu_id": 48336,
-    "mal_id": 57562,
+    "mal_id": [
+      57562,
+      60595
+    ],
     "type": "TV",
     "notify.moe_id": "jo-Q9RdSg",
     "simkl_id": 2326266,
@@ -134313,7 +134320,10 @@
     "anisearch_id": 19992,
     "anidb_id": 19065,
     "kitsu_id": 49439,
-    "mal_id": 60551,
+    "mal_id": [
+      60551,
+      63153
+    ],
     "type": "TV",
     "notify.moe_id": "AfuIcLINR",
     "animecountdown_id": 2665964,
@@ -172130,7 +172140,7 @@
   },
   {
     "thetvdb_id": 80278,
-    "imdb_id": null,
+    "imdb_id": "tt1483553",
     "anisearch_id": 4009,
     "themoviedb_id": 36359,
     "kitsu_id": 2006,
@@ -238700,6 +238710,7 @@
     "animecountdown_id": 2734214,
     "simkl_id": 2734214,
     "anilist_id": 187860,
+    "imdb_id": "tt38691315",
     "tmdb_show_id": 286236,
     "tvdb_id": 461372
   },
@@ -263928,7 +263939,8 @@
     "notify.moe_id": "_bqBpFiiR",
     "animecountdown_id": 1093407,
     "simkl_id": 1093407,
-    "anilist_id": 102367
+    "anilist_id": 102367,
+    "imdb_id": "tt39215299"
   },
   {
     "mal_id": 59037,
@@ -273955,7 +273967,8 @@
     "animecountdown_id": 36494,
     "simkl_id": 36494,
     "anilist_id": 9416,
-    "imdb_id": "tt2572226"
+    "imdb_id": "tt2572226",
+    "tmdb_movie_id": 453250
   },
   {
     "anime-planet_id": "rent-a-girlfriend-season-3-x-ambers-collab-mini-animation",
@@ -288630,7 +288643,11 @@
     "anisearch_id": 16754,
     "themoviedb_id": 113808,
     "kitsu_id": 45420,
-    "mal_id": 50306,
+    "mal_id": [
+      50306,
+      56178,
+      59629
+    ],
     "type": "TV",
     "notify.moe_id": "ROaWFCK7R",
     "simkl_id": 1771535,
@@ -337260,8 +337277,14 @@
     "animecountdown_id": 2766046,
     "simkl_id": 2766046,
     "anilist_id": 123147,
-    "imdb_id": "tt6035092",
-    "tmdb_movie_id": 134575
+    "imdb_id": [
+      "tt12568162",
+      "tt6035092"
+    ],
+    "tmdb_movie_id": [
+      134575,
+      1387985
+    ]
   },
   {
     "anime-planet_id": "tian-tian-hao-haizi",
@@ -340414,7 +340437,8 @@
     "notify.moe_id": "y00AtKmiR",
     "animecountdown_id": 49780,
     "simkl_id": 49780,
-    "anilist_id": 21061
+    "anilist_id": 21061,
+    "tmdb_movie_id": 375983
   },
   {
     "imdb_id": "tt0808506",
