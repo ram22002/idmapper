@@ -43733,7 +43733,9 @@
     "animecountdown_id": 1433501,
     "simkl_id": 1433501,
     "anilist_id": 126650,
-    "imdb_id": "tt13102918"
+    "imdb_id": "tt13102918",
+    "tmdb_show_id": 196256,
+    "tvdb_id": 422680
   },
   {
     "livechart_id": 11110,
@@ -242838,7 +242840,9 @@
     "notify.moe_id": "NPMWpKiig",
     "animecountdown_id": 749507,
     "simkl_id": 749507,
-    "anilist_id": 8848
+    "anilist_id": 8848,
+    "imdb_id": "tt13445170",
+    "tmdb_movie_id": 311008
   },
   {
     "livechart_id": 7903,
@@ -304540,7 +304544,8 @@
     "simkl_id": 552648,
     "anilist_id": 21601,
     "imdb_id": "tt5824736",
-    "tmdb_show_id": 66999
+    "tmdb_show_id": 66999,
+    "tvdb_id": 310027
   },
   {
     "livechart_id": 2565,
@@ -320795,7 +320800,10 @@
     "kitsu_id": 50040,
     "mal_id": 62076,
     "type": "TV",
-    "anilist_id": 196187
+    "anilist_id": 196187,
+    "imdb_id": "tt37614297",
+    "tmdb_show_id": 296286,
+    "tvdb_id": 465973
   },
   {
     "anime-planet_id": "ryuseitai-super-nova-revolu5tar",
@@ -380257,7 +380265,7 @@
   },
   {
     "thetvdb_id": 272309,
-    "imdb_id": "tt5756750",
+    "imdb_id": "tt2942228",
     "anisearch_id": 8308,
     "themoviedb_id": 61441,
     "kitsu_id": 7700,
