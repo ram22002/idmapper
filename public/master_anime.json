@@ -316,7 +316,7 @@
     },
     "tmdb_show_id": 1041,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e26"
     }
   },
   {
@@ -768,7 +768,7 @@
     },
     "tmdb_show_id": 16830,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e13"
     }
   },
   {
@@ -3385,7 +3385,7 @@
     },
     "tmdb_show_id": 34125,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e12"
     }
   },
   {
@@ -4225,7 +4225,7 @@
     },
     "tmdb_show_id": 8779,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e26"
     }
   },
   {
@@ -4514,7 +4514,7 @@
     "tmdb_movie_id": 56191,
     "tmdb_show_id": 43341,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e6"
     }
   },
   {
@@ -9331,7 +9331,7 @@
     ],
     "tmdb_show_id": 97412,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e3"
     }
   },
   {
@@ -11815,7 +11815,7 @@
     },
     "tmdb_show_id": 34857,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e26"
     }
   },
   {
@@ -12814,7 +12814,7 @@
     "imdb_id": "tt0297994",
     "tmdb_show_id": 102177,
     "tvdb_mappings": {
-      "s1": "e1-e3"
+      "s1": ""
     }
   },
   {
@@ -13554,7 +13554,7 @@
     },
     "tmdb_show_id": 34698,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e27"
     }
   },
   {
@@ -23109,7 +23109,7 @@
     },
     "tmdb_show_id": 35236,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e76"
     }
   },
   {
@@ -30184,7 +30184,7 @@
     },
     "tmdb_show_id": 132251,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e2"
     }
   },
   {
@@ -38681,7 +38681,7 @@
     },
     "tmdb_show_id": 34826,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e13"
     }
   },
   {
@@ -38841,7 +38841,7 @@
     },
     "tmdb_show_id": 98747,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e6"
     }
   },
   {
@@ -42278,9 +42278,7 @@
       "tmdb": 1
     },
     "tmdb_show_id": 10797,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "TV",
@@ -44870,7 +44868,7 @@
     },
     "tmdb_show_id": 34857,
     "tvdb_mappings": {
-      "s2": ""
+      "s2": "e1-e26"
     }
   },
   {
@@ -47153,7 +47151,7 @@
     },
     "tmdb_show_id": 37798,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e130"
     }
   },
   {
@@ -54468,7 +54466,7 @@
     },
     "tmdb_show_id": 37858,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e24"
     }
   },
   {
@@ -234984,7 +234982,7 @@
     },
     "tmdb_show_id": 63926,
     "tvdb_mappings": {
-      "s3": "e1-e12"
+      "s3": ""
     }
   },
   {
@@ -249149,9 +249147,7 @@
       "tmdb": 2
     },
     "tmdb_show_id": 229443,
-    "tvdb_mappings": {
-      "s2": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "ONA",
@@ -277559,7 +277555,8 @@
     "anilist_id": 205430,
     "anime-planet_id": "i-lost-my-adventurers-license-but-its-fine-because-i-have-an-adorable-daughter-now",
     "livechart_id": 13470,
-    "mal_id": 63256
+    "mal_id": 63256,
+    "anidb_id": 19810
   },
   {
     "type": "SPECIAL",
