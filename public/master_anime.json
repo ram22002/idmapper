@@ -6003,7 +6003,8 @@
       "s30": "e1-e35",
       "s31": "e1-e41",
       "s32": "e1-e39",
-      "s33": ""
+      "s33": "e1-e39",
+      "s34": ""
     }
   },
   {
@@ -58741,6 +58742,7 @@
     "simkl_id": 37442,
     "themoviedb_id": 83479,
     "tvdb_id": 157691,
+    "tmdb_movie_id": 335050,
     "tmdb_show_id": 83479,
     "tvdb_mappings": {
       "s0": "e4"
@@ -65451,7 +65453,7 @@
     "animenewsnetwork_id": 6547,
     "anime-planet_id": "living-for-the-day-after-tomorrow",
     "anisearch_id": 3624,
-    "imdb_id": "tt2000412",
+    "imdb_id": "tt1429175",
     "kitsu_id": 1394,
     "livechart_id": 5080,
     "mal_id": 1554,
@@ -101449,7 +101451,7 @@
     "simkl_id": 37456,
     "themoviedb_id": 45088,
     "tvdb_id": 195571,
-    "imdb_id": "tt2629754",
+    "imdb_id": "tt28713509",
     "tmdb_show_id": 45088,
     "tvdb_mappings": {
       "s0": "e1,e3,e8-e9"
@@ -259793,7 +259795,10 @@
     "kitsu_id": 50023,
     "livechart_id": 13233,
     "mal_id": 62001,
-    "simkl_id": 2832222
+    "simkl_id": 2832222,
+    "imdb_id": "tt37532356",
+    "tmdb_show_id": 260463,
+    "tvdb_id": 452711
   },
   {
     "type": "SPECIAL",
@@ -259961,7 +259966,10 @@
     "kitsu_id": 50171,
     "livechart_id": 13243,
     "mal_id": 62050,
-    "simkl_id": 2833326
+    "simkl_id": 2833326,
+    "imdb_id": "tt17351512",
+    "tmdb_show_id": 296870,
+    "tvdb_id": 465799
   },
   {
     "type": "TV",
