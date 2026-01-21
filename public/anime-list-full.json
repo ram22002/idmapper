@@ -216231,6 +216231,7 @@
   {
     "type": "ONA",
     "anidb_id": 19148,
+    "anilist_id": 206289,
     "animecountdown_id": 2712470,
     "anime-planet_id": "zhanshen-lianmeng",
     "mal_id": 59634,
@@ -219207,12 +219208,14 @@
     "type": "TV",
     "anidb_id": 19479,
     "anilist_id": 196187,
+    "animecountdown_id": 2838478,
     "animenewsnetwork_id": 37088,
     "anime-planet_id": "smoking-behind-the-supermarket-with-you",
     "anisearch_id": 20774,
     "kitsu_id": 50040,
     "livechart_id": 13247,
-    "mal_id": 62076
+    "mal_id": 62076,
+    "simkl_id": 2838478
   },
   {
     "type": "ONA",
@@ -219514,6 +219517,7 @@
   {
     "type": "ONA",
     "anidb_id": 19517,
+    "anilist_id": 206284,
     "animecountdown_id": 2853594,
     "anime-planet_id": "xiangzhe-xingchen-de-changzheng",
     "anisearch_id": 20856,
@@ -219579,6 +219583,7 @@
   {
     "type": "ONA",
     "anidb_id": 19525,
+    "anilist_id": 206256,
     "animecountdown_id": 2858434,
     "anime-planet_id": "piaomiao-jian-xian-chuan",
     "mal_id": 62167,
@@ -221761,7 +221766,8 @@
     "anilist_id": 205966,
     "animenewsnetwork_id": 38280,
     "kitsu_id": 50474,
-    "livechart_id": 13479
+    "livechart_id": 13479,
+    "mal_id": 63325
   },
   {
     "type": "MOVIE",
@@ -221776,13 +221782,49 @@
   },
   {
     "type": "UNKNOWN",
-    "anidb_id": 19834
+    "anidb_id": 19834,
+    "anilist_id": 206163,
+    "anisearch_id": 21165,
+    "livechart_id": 13481,
+    "mal_id": 63323
   },
   {
     "type": "TV",
     "anidb_id": 19837,
     "anilist_id": 206249,
-    "livechart_id": 13485
+    "animenewsnetwork_id": 38308,
+    "livechart_id": 13485,
+    "mal_id": 63324
+  },
+  {
+    "type": "TV",
+    "anidb_id": 19838
+  },
+  {
+    "type": "TV",
+    "anidb_id": 19839,
+    "animecountdown_id": 2995880,
+    "simkl_id": 2995880
+  },
+  {
+    "type": "ONA",
+    "anidb_id": 19840,
+    "anilist_id": 168251,
+    "anime-planet_id": "hitori-no-shita-the-outcast-xiutie-chongxian",
+    "kitsu_id": 50457,
+    "mal_id": 58056
+  },
+  {
+    "type": "ONA",
+    "anidb_id": 19841
+  },
+  {
+    "type": "MOVIE",
+    "anidb_id": 19843
+  },
+  {
+    "type": "ONA",
+    "anidb_id": 19844
   },
   {
     "type": "SPECIAL",
@@ -232615,6 +232657,10 @@
     "anilist_id": 188367
   },
   {
+    "type": "ONA",
+    "anilist_id": 206290
+  },
+  {
     "type": "MOVIE",
     "anilist_id": 182554
   },
@@ -237417,6 +237463,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206270,
     "anime-planet_id": "the-demon-hunter-3",
     "mal_id": 62651
   },
@@ -245603,6 +245650,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206283,
     "mal_id": 62945
   },
   {
@@ -246139,6 +246187,7 @@
   },
   {
     "type": "MOVIE",
+    "anilist_id": 206279,
     "anime-planet_id": "ding-ding-zhan-hou-wang",
     "mal_id": 43458
   },
@@ -246819,8 +246868,10 @@
   },
   {
     "type": "TV",
+    "animecountdown_id": 2995878,
     "livechart_id": 13486,
-    "mal_id": 63316
+    "mal_id": 63316,
+    "simkl_id": 2995878
   },
   {
     "type": "TV",
@@ -256626,6 +256677,10 @@
     "mal_id": 55720
   },
   {
+    "type": "SPECIAL",
+    "mal_id": 63327
+  },
+  {
     "type": "ONA",
     "animenewsnetwork_id": 36270,
     "livechart_id": 13172
@@ -265665,6 +265720,11 @@
     "mal_id": 51056
   },
   {
+    "type": "MOVIE",
+    "animecountdown_id": 2995882,
+    "simkl_id": 2995882
+  },
+  {
     "type": "TV",
     "animenewsnetwork_id": 20547
   },
@@ -267052,6 +267112,10 @@
     "anime-planet_id": "hoshikui-san-to-hoshinoki"
   },
   {
+    "type": "SPECIAL",
+    "mal_id": 63328
+  },
+  {
     "type": "MOVIE",
     "anime-planet_id": "hoshino-kun-no-ni-rui-da",
     "mal_id": 34707
@@ -268075,6 +268139,7 @@
   },
   {
     "type": "MOVIE",
+    "anilist_id": 206280,
     "anime-planet_id": "huoyan-shan",
     "mal_id": 43241
   },
@@ -271947,7 +272012,8 @@
   },
   {
     "type": "SPECIAL",
-    "anilist_id": 206250
+    "anilist_id": 206250,
+    "mal_id": 63319
   },
   {
     "type": "SPECIAL",
@@ -272004,6 +272070,11 @@
   {
     "type": "SPECIAL",
     "anime-planet_id": "iwaki-meisei-daigaku-ohai-alii-kagayaku-hi-no-tame-ni"
+  },
+  {
+    "type": "TV",
+    "animecountdown_id": 2995876,
+    "simkl_id": 2995876
   },
   {
     "type": "OVA",
@@ -274485,6 +274556,10 @@
     "animenewsnetwork_id": 31174
   },
   {
+    "type": "TV",
+    "anisearch_id": 21167
+  },
+  {
     "type": "UNKNOWN",
     "anisearch_id": 17722
   },
@@ -275481,6 +275556,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206276,
     "mal_id": 62790
   },
   {
@@ -286999,6 +287075,7 @@
   },
   {
     "type": "TV",
+    "anilist_id": 206266,
     "anime-planet_id": "lei-su-deng-yi-fei-chong-tian",
     "mal_id": 43303
   },
@@ -290374,6 +290451,10 @@
     "mal_id": 28559
   },
   {
+    "type": "ONA",
+    "anime-planet_id": "magical-suite-prism-nana-pilot-pv"
+  },
+  {
     "type": "MOVIE",
     "animenewsnetwork_id": 3674
   },
@@ -293403,6 +293484,13 @@
   {
     "type": "TV",
     "animenewsnetwork_id": 35420
+  },
+  {
+    "type": "MOVIE",
+    "anilist_id": 206298,
+    "animenewsnetwork_id": 38316,
+    "livechart_id": 13489,
+    "mal_id": 63326
   },
   {
     "type": "SPECIAL",
@@ -300851,6 +300939,10 @@
   },
   {
     "type": "SPECIAL",
+    "mal_id": 63318
+  },
+  {
+    "type": "SPECIAL",
     "anilist_id": 5865,
     "anime-planet_id": "nanaka-6-17-ojamana-nanaka",
     "anisearch_id": 8431,
@@ -307380,7 +307472,8 @@
   },
   {
     "type": "ONA",
-    "livechart_id": 13487
+    "livechart_id": 13487,
+    "mal_id": 63322
   },
   {
     "type": "SPECIAL",
@@ -315886,6 +315979,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206277,
     "mal_id": 63020
   },
   {
@@ -317332,6 +317426,11 @@
   {
     "type": "TV",
     "animenewsnetwork_id": 35393
+  },
+  {
+    "type": "ONA",
+    "animecountdown_id": 2995856,
+    "simkl_id": 2995856
   },
   {
     "type": "MOVIE",
@@ -331126,12 +331225,6 @@
     "simkl_id": 2993866
   },
   {
-    "type": "UNKNOWN",
-    "anilist_id": 206163,
-    "anisearch_id": 21165,
-    "livechart_id": 13481
-  },
-  {
     "type": "OVA",
     "animenewsnetwork_id": 9334,
     "anisearch_id": 4574,
@@ -339463,6 +339556,11 @@
     "kitsu_id": 50087
   },
   {
+    "type": "ONA",
+    "animecountdown_id": 2995884,
+    "simkl_id": 2995884
+  },
+  {
     "type": "TV",
     "animenewsnetwork_id": 34281
   },
@@ -340269,6 +340367,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206274,
     "mal_id": 62794
   },
   {
@@ -348408,6 +348507,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206272,
     "anime-planet_id": "wan-xiang-zhi-wang",
     "mal_id": 61563
   },
@@ -348544,6 +348644,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206282,
     "mal_id": 62954
   },
   {
@@ -350308,6 +350409,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206292,
     "anime-planet_id": "wo-xiu-xianjie-de-gongdi",
     "mal_id": 60794
   },
@@ -350340,6 +350442,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206275,
     "mal_id": 62953
   },
   {
@@ -351004,6 +351107,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206287,
     "anime-planet_id": "galactic-storm-warriors",
     "mal_id": 62704
   },
@@ -351493,6 +351597,7 @@
   },
   {
     "type": "MOVIE",
+    "anilist_id": 206281,
     "anime-planet_id": "xiao-ba-jie",
     "mal_id": 43533
   },
@@ -355149,13 +355254,6 @@
     "mal_id": 37090
   },
   {
-    "type": "ONA",
-    "anilist_id": 168251,
-    "anime-planet_id": "hitori-no-shita-the-outcast-xiutie-chongxian",
-    "kitsu_id": 50457,
-    "mal_id": 58056
-  },
-  {
     "type": "MOVIE",
     "anisearch_id": 14384
   },
@@ -355215,6 +355313,7 @@
   },
   {
     "type": "ONA",
+    "anilist_id": 206273,
     "mal_id": 62789
   },
   {
@@ -357186,6 +357285,10 @@
     "anime-planet_id": "yuki-matsuri",
     "kitsu_id": 14244,
     "mal_id": 37075
+  },
+  {
+    "type": "SPECIAL",
+    "mal_id": 63321
   },
   {
     "type": "SPECIAL",
