@@ -51820,6 +51820,7 @@
     "simkl_id": 39450,
     "themoviedb_id": 57911,
     "tvdb_id": 252696,
+    "tmdb_movie_id": 64789,
     "tmdb_show_id": 57911,
     "tvdb_mappings": {
       "s0": "e1"
@@ -80293,7 +80294,8 @@
     "kitsu_id": 4784,
     "livechart_id": 12095,
     "mal_id": 6917,
-    "simkl_id": 38964
+    "simkl_id": 38964,
+    "imdb_id": "tt24553854"
   },
   {
     "type": "TV",
@@ -114031,7 +114033,7 @@
     "animenewsnetwork_id": 12896,
     "anime-planet_id": "future-diary",
     "anisearch_id": 7050,
-    "imdb_id": "tt2095711",
+    "imdb_id": "tt2069441",
     "kitsu_id": 6266,
     "livechart_id": 1196,
     "mal_id": [
@@ -153950,6 +153952,8 @@
     "livechart_id": 1715,
     "mal_id": 31201,
     "simkl_id": 508616,
+    "imdb_id": "tt5544700",
+    "tmdb_movie_id": 384345,
     "tvdb_id": 281405,
     "tvdb_mappings": {
       "s0": "e36"
@@ -256935,7 +256939,10 @@
     "simkl_id": 2723912,
     "imdb_id": "tt37038619",
     "tmdb_show_id": 285070,
-    "tvdb_id": 460607
+    "tvdb_id": 460607,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -261376,7 +261383,10 @@
     "simkl_id": 2892688,
     "imdb_id": "tt38572776",
     "tmdb_show_id": 297286,
-    "tvdb_id": 466376
+    "tvdb_id": 466376,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -262706,7 +262716,12 @@
     "anisearch_id": 21076,
     "kitsu_id": 50390,
     "livechart_id": 13421,
-    "mal_id": 63087
+    "mal_id": 63087,
+    "tmdb_show_id": 56559,
+    "tvdb_id": 271591,
+    "tvdb_mappings": {
+      "s16": ""
+    }
   },
   {
     "type": "UNKNOWN",
@@ -274533,6 +274548,7 @@
     "kitsu_id": 46323,
     "livechart_id": 11363,
     "mal_id": 52976,
+    "anidb_id": 7991,
     "imdb_id": "tt22445494",
     "tmdb_show_id": 211057,
     "tvdb_id": 425148,
@@ -274548,6 +274564,7 @@
     "kitsu_id": 6084,
     "livechart_id": 3769,
     "mal_id": 10218,
+    "anidb_id": 7991,
     "imdb_id": "tt2210479",
     "tmdb_movie_id": 113082,
     "tvdb_id": 425148,
@@ -274563,6 +274580,7 @@
     "kitsu_id": 6664,
     "livechart_id": 927,
     "mal_id": 12113,
+    "anidb_id": 7991,
     "imdb_id": "tt2358911",
     "tmdb_movie_id": 118412,
     "tvdb_id": 425148,
@@ -274578,6 +274596,7 @@
     "kitsu_id": 6665,
     "livechart_id": 900,
     "mal_id": 12115,
+    "anidb_id": 7991,
     "imdb_id": "tt2358913",
     "tmdb_movie_id": 144288,
     "tvdb_id": 425148,
@@ -290572,7 +290591,9 @@
   },
   {
     "type": "MOVIE",
-    "anilist_id": 198368
+    "anilist_id": 198368,
+    "imdb_id": "tt38201958",
+    "tmdb_movie_id": 1542261
   },
   {
     "type": "SPECIAL",
