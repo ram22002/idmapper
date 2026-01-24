@@ -2565,7 +2565,10 @@
       "tmdb": 1
     },
     "tmdb_show_id": 42698,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s0": "e1",
+      "s1": "e1-e12"
+    }
   },
   {
     "type": "TV",
@@ -215780,7 +215783,7 @@
     "imdb_id": "tt13749554",
     "tmdb_show_id": 132848,
     "tvdb_mappings": {
-      "s1": "e1-e4"
+      "s1": "e1-e2|-2"
     }
   },
   {
