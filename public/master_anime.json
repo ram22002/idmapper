@@ -51803,6 +51803,7 @@
     "simkl_id": 611127,
     "themoviedb_id": 57911,
     "tvdb_id": 252696,
+    "tmdb_movie_id": 326146,
     "tmdb_show_id": 57911,
     "tvdb_mappings": {
       "s0": "e26"
@@ -90974,6 +90975,7 @@
     "simkl_id": 40594,
     "themoviedb_id": 57911,
     "tvdb_id": 252696,
+    "tmdb_movie_id": 134162,
     "tmdb_show_id": 57911,
     "tvdb_mappings": {
       "s0": "e13"
@@ -115867,6 +115869,7 @@
     "simkl_id": 536010,
     "themoviedb_id": 57911,
     "tvdb_id": 281405,
+    "tmdb_movie_id": 160642,
     "tmdb_show_id": 57911,
     "tvdb_mappings": {
       "s0": "e32"
@@ -178982,7 +178985,9 @@
     "kitsu_id": 13572,
     "livechart_id": 2728,
     "mal_id": 35739,
-    "simkl_id": 693331
+    "simkl_id": 693331,
+    "tmdb_show_id": 73217,
+    "tvdb_id": 336280
   },
   {
     "type": "MOVIE",
@@ -251344,7 +251349,8 @@
     "kitsu_id": 49008,
     "livechart_id": 12737,
     "mal_id": 59204,
-    "simkl_id": 2505906
+    "simkl_id": 2505906,
+    "imdb_id": "tt32813343"
   },
   {
     "type": "TV",
@@ -252408,7 +252414,12 @@
     "anime-planet_id": "feng-ling-yu-xiu-2nd-season-tebie-pian",
     "kitsu_id": 50241,
     "mal_id": 59391,
-    "simkl_id": 2535310
+    "simkl_id": 2535310,
+    "tmdb_show_id": 105075,
+    "tvdb_id": 379282,
+    "tvdb_mappings": {
+      "s0": "e2-"
+    }
   },
   {
     "type": "ONA",
@@ -290596,6 +290607,7 @@
     "type": "MOVIE",
     "anilist_id": 198368,
     "imdb_id": "tt38201958",
+    "mal_id": 62508,
     "tmdb_movie_id": 1542261
   },
   {
@@ -359593,7 +359605,9 @@
     "kitsu_id": 13928,
     "livechart_id": 5977,
     "mal_id": 36520,
-    "anidb_id": 13227
+    "anidb_id": 13227,
+    "tmdb_show_id": 73217,
+    "tvdb_id": 336280
   },
   {
     "type": "TV",
