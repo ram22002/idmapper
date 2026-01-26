@@ -316,7 +316,7 @@
     },
     "tmdb_show_id": 1041,
     "tvdb_mappings": {
-      "s1": "e1-e26"
+      "s1": ""
     }
   },
   {
@@ -768,7 +768,7 @@
     },
     "tmdb_show_id": 16830,
     "tvdb_mappings": {
-      "s1": "e1-e13"
+      "s1": ""
     }
   },
   {
@@ -3388,7 +3388,7 @@
     },
     "tmdb_show_id": 34125,
     "tvdb_mappings": {
-      "s1": "e1-e12"
+      "s1": ""
     }
   },
   {
@@ -4228,7 +4228,7 @@
     },
     "tmdb_show_id": 8779,
     "tvdb_mappings": {
-      "s1": "e1-e26"
+      "s1": ""
     }
   },
   {
@@ -4517,7 +4517,7 @@
     "tmdb_movie_id": 56191,
     "tmdb_show_id": 43341,
     "tvdb_mappings": {
-      "s1": "e1-e6"
+      "s1": ""
     }
   },
   {
@@ -11819,7 +11819,7 @@
     },
     "tmdb_show_id": 34857,
     "tvdb_mappings": {
-      "s1": "e1-e26"
+      "s1": ""
     }
   },
   {
@@ -13558,7 +13558,7 @@
     },
     "tmdb_show_id": 34698,
     "tvdb_mappings": {
-      "s1": "e1-e27"
+      "s1": ""
     }
   },
   {
@@ -23113,7 +23113,7 @@
     },
     "tmdb_show_id": 35236,
     "tvdb_mappings": {
-      "s1": "e1-e76"
+      "s1": ""
     }
   },
   {
@@ -30188,7 +30188,7 @@
     },
     "tmdb_show_id": 132251,
     "tvdb_mappings": {
-      "s1": "e1-e2"
+      "s1": ""
     }
   },
   {
@@ -31608,7 +31608,7 @@
     "imdb_id": "tt0421426",
     "tmdb_show_id": 26396,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e30"
     }
   },
   {
@@ -38685,7 +38685,7 @@
     },
     "tmdb_show_id": 34826,
     "tvdb_mappings": {
-      "s1": "e1-e13"
+      "s1": ""
     }
   },
   {
@@ -38845,7 +38845,7 @@
     },
     "tmdb_show_id": 98747,
     "tvdb_mappings": {
-      "s1": "e1-e6"
+      "s1": ""
     }
   },
   {
@@ -44872,7 +44872,7 @@
     },
     "tmdb_show_id": 34857,
     "tvdb_mappings": {
-      "s2": "e1-e26"
+      "s2": ""
     }
   },
   {
@@ -47154,7 +47154,7 @@
     },
     "tmdb_show_id": 37798,
     "tvdb_mappings": {
-      "s1": "e1-e130"
+      "s1": ""
     }
   },
   {
@@ -54471,7 +54471,7 @@
     },
     "tmdb_show_id": 37858,
     "tvdb_mappings": {
-      "s1": "e1-e24"
+      "s1": ""
     }
   },
   {
@@ -61254,7 +61254,9 @@
       "tmdb": 1
     },
     "tmdb_show_id": 65136,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -203424,9 +203426,7 @@
       "tmdb": 2
     },
     "tmdb_show_id": 87473,
-    "tvdb_mappings": {
-      "s2": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "ONA",
@@ -223369,9 +223369,11 @@
       "tvdb": 2,
       "tmdb": 2
     },
+    "imdb_id": "tt15684222",
     "tmdb_mappings": {
       "s1": "e1-e6"
     },
+    "tmdb_movie_id": 970468,
     "tmdb_show_id": 130996,
     "tvdb_mappings": {
       "s2": ""
@@ -234996,7 +234998,7 @@
     },
     "tmdb_show_id": 63926,
     "tvdb_mappings": {
-      "s3": ""
+      "s3": "e1-e12"
     }
   },
   {
@@ -249161,7 +249163,9 @@
       "tmdb": 2
     },
     "tmdb_show_id": 229443,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s2": ""
+    }
   },
   {
     "type": "ONA",
@@ -251350,7 +251354,8 @@
     "livechart_id": 12737,
     "mal_id": 59204,
     "simkl_id": 2505906,
-    "imdb_id": "tt32813343"
+    "imdb_id": "tt32813343",
+    "tmdb_show_id": 303272
   },
   {
     "type": "TV",
@@ -252418,7 +252423,7 @@
     "tmdb_show_id": 105075,
     "tvdb_id": 379282,
     "tvdb_mappings": {
-      "s0": "e2-"
+      "s0": "e2-e3"
     }
   },
   {
@@ -253080,7 +253085,10 @@
     "kitsu_id": 49183,
     "livechart_id": 12823,
     "mal_id": 59741,
-    "simkl_id": 2573730
+    "simkl_id": 2573730,
+    "imdb_id": "tt33334216",
+    "tmdb_show_id": 270603,
+    "tvdb_id": 453028
   },
   {
     "type": "TV",
