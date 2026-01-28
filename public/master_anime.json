@@ -1469,7 +1469,6 @@
       "tmdb": 1
     },
     "imdb_id": "tt0368185",
-    "tmdb_movie_id": 445011,
     "tmdb_show_id": 34688,
     "tvdb_mappings": {
       "s1": ""
@@ -69209,6 +69208,7 @@
     "animenewsnetwork_id": 1127,
     "anime-planet_id": "fushigi-mahou-fun-fun-pharmacy",
     "anisearch_id": 3778,
+    "imdb_id": "tt31434856",
     "kitsu_id": 5364,
     "livechart_id": 6796,
     "mal_id": 8503,
@@ -222939,7 +222939,7 @@
     "animecountdown_id": 1696525,
     "anime-planet_id": "fantasia-sango-realm-of-legends",
     "anisearch_id": 16518,
-    "imdb_id": "",
+    "imdb_id": "tt15176722",
     "kitsu_id": 44943,
     "livechart_id": 10726,
     "mal_id": 49514,
@@ -223982,8 +223982,13 @@
     "livechart_id": 11385,
     "mal_id": 49559,
     "simkl_id": 2480746,
-    "tmdb_show_id": 71194,
+    "themoviedb_id": 71194,
     "tvdb_id": 326270,
+    "season": {
+      "tvdb": 3,
+      "tmdb": 3
+    },
+    "tmdb_show_id": 71194,
     "tvdb_mappings": {
       "s3": "e1-e17"
     }
@@ -240168,13 +240173,18 @@
     "animenewsnetwork_id": 27520,
     "anime-planet_id": "gintama-mr-ginpachis-zany-class",
     "anisearch_id": 18283,
+    "imdb_id": "tt27182605",
     "kitsu_id": 47198,
     "livechart_id": 11876,
     "mal_id": 54757,
     "simkl_id": 2124752,
-    "imdb_id": "tt27182605",
-    "tmdb_show_id": 222624,
+    "themoviedb_id": 222624,
     "tvdb_id": 465543,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 222624,
     "tvdb_mappings": {
       "s1": "e1-e12"
     }
@@ -252421,8 +252431,9 @@
     "kitsu_id": 50241,
     "mal_id": 59391,
     "simkl_id": 2535310,
-    "tmdb_show_id": 105075,
+    "themoviedb_id": 105075,
     "tvdb_id": 379282,
+    "tmdb_show_id": 105075,
     "tvdb_mappings": {
       "s0": "e2-e3"
     }
@@ -253606,7 +253617,7 @@
     "tvdb_id": 424536,
     "season": {
       "tvdb": 2,
-      "tmdb": 2
+      "tmdb": 1
     },
     "tmdb_show_id": 209867,
     "tvdb_mappings": {
@@ -253644,12 +253655,12 @@
     "animenewsnetwork_id": 33630,
     "anime-planet_id": "the-dangers-in-my-heart-movie",
     "anisearch_id": 19636,
+    "imdb_id": "tt21423786",
     "kitsu_id": 49249,
     "livechart_id": 12862,
     "mal_id": 59985,
     "simkl_id": 2596002,
     "themoviedb_id": 1363979,
-    "imdb_id": "tt21423786",
     "tmdb_movie_id": 1363979
   },
   {
@@ -255046,13 +255057,18 @@
     "animenewsnetwork_id": 34089,
     "anime-planet_id": "shabake",
     "anisearch_id": 19836,
+    "imdb_id": "tt37431548",
     "kitsu_id": 49374,
     "livechart_id": 12943,
     "mal_id": 60378,
     "simkl_id": 2645354,
-    "imdb_id": "tt37431548",
-    "tmdb_show_id": 278059,
+    "themoviedb_id": 278059,
     "tvdb_id": 457106,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 278059,
     "tvdb_mappings": {
       "s1": "e1-e13"
     }
@@ -255384,13 +255400,18 @@
     "animenewsnetwork_id": 34154,
     "anime-planet_id": "necronomico-and-the-cosmic-horror-show",
     "anisearch_id": 19957,
+    "imdb_id": "tt36469598",
     "kitsu_id": 49902,
     "livechart_id": 12964,
     "mal_id": 60505,
     "simkl_id": 2659222,
-    "imdb_id": "tt36469598",
-    "tmdb_show_id": 279993,
+    "themoviedb_id": 279993,
     "tvdb_id": 457734,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 279993,
     "tvdb_mappings": {
       "s1": "e1-e12"
     }
@@ -256956,13 +256977,18 @@
     "animecountdown_id": 2723912,
     "anime-planet_id": "ninja-vs-gokudo",
     "anisearch_id": 20214,
+    "imdb_id": "tt37038619",
     "kitsu_id": 49926,
     "livechart_id": 13051,
     "mal_id": 61067,
     "simkl_id": 2723912,
-    "imdb_id": "tt37038619",
-    "tmdb_show_id": 285070,
+    "themoviedb_id": 285070,
     "tvdb_id": 460607,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 285070,
     "tvdb_mappings": {
       "s1": ""
     }
@@ -261400,13 +261426,18 @@
     "animenewsnetwork_id": 37245,
     "anime-planet_id": "potion-wagami-wo-tasukeru",
     "anisearch_id": 20804,
+    "imdb_id": "tt38572776",
     "kitsu_id": 50196,
     "livechart_id": 13257,
     "mal_id": 62144,
     "simkl_id": 2892688,
-    "imdb_id": "tt38572776",
-    "tmdb_show_id": 297286,
+    "themoviedb_id": 297286,
     "tvdb_id": 466376,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 297286,
     "tvdb_mappings": {
       "s1": ""
     }
@@ -262737,11 +262768,17 @@
     "anilist_id": 203939,
     "anime-planet_id": "yamishibai-japanese-ghost-stories-16th-season",
     "anisearch_id": 21076,
+    "imdb_id": "tt3111906",
     "kitsu_id": 50390,
     "livechart_id": 13421,
     "mal_id": 63087,
-    "tmdb_show_id": 56559,
+    "themoviedb_id": 56559,
     "tvdb_id": 271591,
+    "season": {
+      "tvdb": 16,
+      "tmdb": 16
+    },
+    "tmdb_show_id": 56559,
     "tvdb_mappings": {
       "s16": ""
     }
@@ -356301,7 +356338,7 @@
     "anime-planet_id": "oshiri-tantei",
     "livechart_id": 3183,
     "mal_id": 35656,
-    "anidb_id": 16946,
+    "anidb_id": 13203,
     "imdb_id": "tt14209702",
     "tmdb_show_id": 96117,
     "tvdb_id": 358138,

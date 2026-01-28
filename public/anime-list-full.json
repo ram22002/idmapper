@@ -56780,6 +56780,7 @@
     "animenewsnetwork_id": 1127,
     "anime-planet_id": "fushigi-mahou-fun-fun-pharmacy",
     "anisearch_id": 3778,
+    "imdb_id": "tt31434856",
     "kitsu_id": 5364,
     "livechart_id": 6796,
     "mal_id": 8503,
@@ -187614,7 +187615,7 @@
     "animecountdown_id": 1696525,
     "anime-planet_id": "fantasia-sango-realm-of-legends",
     "anisearch_id": 16518,
-    "imdb_id": "",
+    "imdb_id": "tt15176722",
     "kitsu_id": 44943,
     "livechart_id": 10726,
     "mal_id": 49514,
@@ -188498,7 +188499,13 @@
     "kitsu_id": 45074,
     "livechart_id": 11385,
     "mal_id": 49559,
-    "simkl_id": 2480746
+    "simkl_id": 2480746,
+    "themoviedb_id": 71194,
+    "tvdb_id": 326270,
+    "season": {
+      "tvdb": 3,
+      "tmdb": 3
+    }
   },
   {
     "type": "ONA",
@@ -200427,7 +200434,7 @@
     "mal_id": 53876,
     "simkl_id": 2059216,
     "themoviedb_id": 220150,
-    "tvdb_id": 433862,
+    "tvdb_id": 76703,
     "season": {
       "tvdb": 20,
       "tmdb": 1
@@ -202234,10 +202241,17 @@
     "animenewsnetwork_id": 27520,
     "anime-planet_id": "gintama-mr-ginpachis-zany-class",
     "anisearch_id": 18283,
+    "imdb_id": "tt27182605",
     "kitsu_id": 47198,
     "livechart_id": 11876,
     "mal_id": 54757,
-    "simkl_id": 2124752
+    "simkl_id": 2124752,
+    "themoviedb_id": 222624,
+    "tvdb_id": 465543,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -212576,7 +212590,9 @@
     "anime-planet_id": "feng-ling-yu-xiu-2nd-season-tebie-pian",
     "kitsu_id": 50241,
     "mal_id": 59391,
-    "simkl_id": 2535310
+    "simkl_id": 2535310,
+    "themoviedb_id": 105075,
+    "tvdb_id": 379282
   },
   {
     "type": "ONA",
@@ -213582,7 +213598,7 @@
     "tvdb_id": 424536,
     "season": {
       "tvdb": 2,
-      "tmdb": 2
+      "tmdb": 1
     }
   },
   {
@@ -213612,6 +213628,7 @@
     "animenewsnetwork_id": 33630,
     "anime-planet_id": "the-dangers-in-my-heart-movie",
     "anisearch_id": 19636,
+    "imdb_id": "tt38650422",
     "kitsu_id": 49249,
     "livechart_id": 12862,
     "mal_id": 59985,
@@ -214817,10 +214834,17 @@
     "animenewsnetwork_id": 34089,
     "anime-planet_id": "shabake",
     "anisearch_id": 19836,
+    "imdb_id": "tt37431548",
     "kitsu_id": 49374,
     "livechart_id": 12943,
     "mal_id": 60378,
-    "simkl_id": 2645354
+    "simkl_id": 2645354,
+    "themoviedb_id": 278059,
+    "tvdb_id": 457106,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -215103,10 +215127,17 @@
     "animenewsnetwork_id": 34154,
     "anime-planet_id": "necronomico-and-the-cosmic-horror-show",
     "anisearch_id": 19957,
+    "imdb_id": "tt36469598",
     "kitsu_id": 49902,
     "livechart_id": 12964,
     "mal_id": 60505,
-    "simkl_id": 2659222
+    "simkl_id": 2659222,
+    "themoviedb_id": 279993,
+    "tvdb_id": 457734,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "MOVIE",
@@ -216453,10 +216484,17 @@
     "animecountdown_id": 2723912,
     "anime-planet_id": "ninja-vs-gokudo",
     "anisearch_id": 20214,
+    "imdb_id": "tt37038619",
     "kitsu_id": 49926,
     "livechart_id": 13051,
     "mal_id": 61067,
-    "simkl_id": 2723912
+    "simkl_id": 2723912,
+    "themoviedb_id": 285070,
+    "tvdb_id": 460607,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -220467,10 +220505,17 @@
     "animenewsnetwork_id": 37245,
     "anime-planet_id": "potion-wagami-wo-tasukeru",
     "anisearch_id": 20804,
+    "imdb_id": "tt38572776",
     "kitsu_id": 50196,
     "livechart_id": 13257,
     "mal_id": 62144,
-    "simkl_id": 2892688
+    "simkl_id": 2892688,
+    "themoviedb_id": 297286,
+    "tvdb_id": 466376,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -221752,9 +221797,16 @@
     "anilist_id": 203939,
     "anime-planet_id": "yamishibai-japanese-ghost-stories-16th-season",
     "anisearch_id": 21076,
+    "imdb_id": "tt3111906",
     "kitsu_id": 50390,
     "livechart_id": 13421,
-    "mal_id": 63087
+    "mal_id": 63087,
+    "themoviedb_id": 56559,
+    "tvdb_id": 271591,
+    "season": {
+      "tvdb": 16,
+      "tmdb": 16
+    }
   },
   {
     "type": "UNKNOWN",
