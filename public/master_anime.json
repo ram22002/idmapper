@@ -1976,8 +1976,7 @@
     "mal_id": 570,
     "simkl_id": 39098,
     "themoviedb_id": 823,
-    "tmdb_movie_id": 823,
-    "tvdb_id": 144171
+    "tmdb_movie_id": 823
   },
   {
     "type": "TV",
@@ -4581,8 +4580,7 @@
     "mal_id": 1793,
     "simkl_id": 36995,
     "themoviedb_id": 42070,
-    "tmdb_movie_id": 42070,
-    "tvdb_id": 290344
+    "tmdb_movie_id": 42070
   },
   {
     "type": "TV",
@@ -17345,8 +17343,7 @@
     "season": {
       "tvdb": 1
     },
-    "tmdb_movie_id": 53034,
-    "tvdb_id": 210801
+    "tmdb_movie_id": 53034
   },
   {
     "type": "SPECIAL",
@@ -21391,7 +21388,10 @@
       "tvdb": 2,
       "tmdb": 2
     },
-    "tmdb_show_id": 46419,
+    "tmdb_mappings": {
+      "s1": "e1-e25"
+    },
+    "tmdb_show_id": 132562,
     "tvdb_mappings": {
       "s1": "e1-e25"
     }
@@ -26282,7 +26282,10 @@
       "tvdb": 4,
       "tmdb": 4
     },
-    "tmdb_show_id": 46419,
+    "tmdb_mappings": {
+      "s1": "e1-e12"
+    },
+    "tmdb_show_id": 121914,
     "tvdb_mappings": {
       "s1": "e14-e25"
     }
@@ -26305,7 +26308,10 @@
       "tvdb": 3,
       "tmdb": 3
     },
-    "tmdb_show_id": 46419,
+    "tmdb_mappings": {
+      "s1": "e1-e13"
+    },
+    "tmdb_show_id": 298064,
     "tvdb_mappings": {
       "s0": "e1-e13"
     }
@@ -69177,7 +69183,9 @@
       4554,
       13781
     ],
-    "simkl_id": 38476
+    "simkl_id": 38476,
+    "imdb_id": "tt4017952",
+    "tmdb_show_id": 235678
   },
   {
     "type": "TV",
@@ -159590,9 +159598,9 @@
     "livechart_id": 2299,
     "mal_id": 32084,
     "simkl_id": 538404,
-    "tvdb_id": 21482,
+    "tvdb_id": 351140,
     "tvdb_mappings": {
-      "s0": "e1-e12"
+      "s1": "e1-e12"
     }
   },
   {
@@ -167106,7 +167114,11 @@
     "kitsu_id": 12670,
     "livechart_id": 2300,
     "mal_id": 33776,
-    "simkl_id": 605431
+    "simkl_id": 605431,
+    "tvdb_id": 351140,
+    "tvdb_mappings": {
+      "s2": "e1-e12"
+    }
   },
   {
     "type": "SPECIAL",
@@ -243869,7 +243881,7 @@
     "mal_id": 56487,
     "simkl_id": 2245060,
     "themoviedb_id": 233785,
-    "tvdb_id": 438986,
+    "tvdb_id": 300989,
     "season": {
       "tvdb": 1,
       "tmdb": 1
@@ -250220,7 +250232,8 @@
     "kitsu_id": 48899,
     "livechart_id": 12679,
     "mal_id": 58929,
-    "simkl_id": 2474924
+    "simkl_id": 2474924,
+    "imdb_id": "tt36517689"
   },
   {
     "type": "TV",
@@ -260815,7 +260828,10 @@
     "simkl_id": 2982892,
     "imdb_id": "tt38581442",
     "tmdb_show_id": 302233,
-    "tvdb_id": 467330
+    "tvdb_id": 471236,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -281810,7 +281826,10 @@
     "mal_id": 61238,
     "imdb_id": "tt36467147",
     "tmdb_show_id": 288419,
-    "tvdb_id": 461564
+    "tvdb_id": 465527,
+    "tvdb_mappings": {
+      "s1": "e1-e12"
+    }
   },
   {
     "type": "SPECIAL",
