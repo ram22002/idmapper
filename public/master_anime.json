@@ -250233,7 +250233,8 @@
     "livechart_id": 12679,
     "mal_id": 58929,
     "simkl_id": 2474924,
-    "imdb_id": "tt36517689"
+    "imdb_id": "tt36517689",
+    "tmdb_show_id": 255358
   },
   {
     "type": "TV",
@@ -262545,8 +262546,7 @@
     "anidb_id": 19783,
     "anilist_id": 204656,
     "livechart_id": 13447,
-    "mal_id": 63151,
-    "tmdb_show_id": 308934
+    "mal_id": 63151
   },
   {
     "type": "ONA",
@@ -274590,7 +274590,8 @@
     "anilist_id": 205747,
     "anime-planet_id": "bero-dashi-chonma",
     "kitsu_id": 11074,
-    "mal_id": 30984
+    "mal_id": 30984,
+    "anidb_id": 19347
   },
   {
     "type": "SPECIAL",
@@ -282438,7 +282439,8 @@
     "anisearch_id": 18904,
     "kitsu_id": 46987,
     "livechart_id": 11779,
-    "mal_id": 54197
+    "mal_id": 54197,
+    "anidb_id": 18423
   },
   {
     "type": "TV",
@@ -282446,7 +282448,8 @@
     "anisearch_id": 20981,
     "kitsu_id": 50178,
     "livechart_id": 12619,
-    "mal_id": 62522
+    "mal_id": 62522,
+    "anidb_id": 19665
   },
   {
     "type": "ONA",
@@ -282463,7 +282466,8 @@
     "anisearch_id": 15568,
     "kitsu_id": 43574,
     "livechart_id": 9992,
-    "mal_id": 42054
+    "mal_id": 42054,
+    "anidb_id": 18514
   },
   {
     "type": "ONA",
@@ -282473,7 +282477,8 @@
     "anisearch_id": 15569,
     "kitsu_id": 43575,
     "livechart_id": 9993,
-    "mal_id": 42055
+    "mal_id": 42055,
+    "anidb_id": 18515
   },
   {
     "type": "ONA",
@@ -283684,7 +283689,8 @@
   },
   {
     "type": "UNKNOWN",
-    "anilist_id": 198946
+    "anilist_id": 198946,
+    "mal_id": 62513
   },
   {
     "type": "MOVIE",
@@ -289782,7 +289788,9 @@
   },
   {
     "type": "UNKNOWN",
-    "anilist_id": 184356
+    "anilist_id": 184356,
+    "anidb_id": 19838,
+    "mal_id": 63316
   },
   {
     "type": "TV",
@@ -298930,7 +298938,8 @@
     "anime-planet_id": "gachiakuta-2nd-season",
     "kitsu_id": 50407,
     "livechart_id": 13445,
-    "mal_id": 63147
+    "mal_id": 63147,
+    "anidb_id": 19779
   },
   {
     "type": "TV",
@@ -303752,7 +303761,8 @@
     "type": "ONA",
     "anilist_id": 205905,
     "kitsu_id": 50462,
-    "mal_id": 62340
+    "mal_id": 62340,
+    "anidb_id": 19835
   },
   {
     "type": "ONA",
@@ -313142,7 +313152,9 @@
   },
   {
     "type": "UNKNOWN",
-    "anilist_id": 204348
+    "anilist_id": 204348,
+    "anidb_id": 19772,
+    "mal_id": 63128
   },
   {
     "type": "SPECIAL",
@@ -314461,7 +314473,8 @@
     "type": "OVA",
     "anilist_id": 187429,
     "anime-planet_id": "ikari-no-daichi",
-    "mal_id": 61074
+    "mal_id": 61074,
+    "anidb_id": 19017
   },
   {
     "type": "ONA",
@@ -316563,7 +316576,8 @@
     "anime-planet_id": "the-brilliant-healers-new-life-in-the-shadows-season-2",
     "kitsu_id": 50456,
     "livechart_id": 13472,
-    "mal_id": 63254
+    "mal_id": 63254,
+    "anidb_id": 19811
   },
   {
     "type": "SPECIAL",
@@ -320595,7 +320609,8 @@
   {
     "type": "MOVIE",
     "anilist_id": 205081,
-    "anime-planet_id": "kaguya-sama-wa-kokurasetai-kanketsu-hen"
+    "anime-planet_id": "kaguya-sama-wa-kokurasetai-kanketsu-hen",
+    "anidb_id": 19801
   },
   {
     "type": "UNKNOWN",
@@ -320828,7 +320843,8 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 168195
+    "anilist_id": 168195,
+    "mal_id": 62738
   },
   {
     "type": "ONA",
@@ -334484,7 +334500,10 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 204396
+    "anilist_id": 204396,
+    "anidb_id": 19750,
+    "mal_id": 63006,
+    "tmdb_show_id": 306541
   },
   {
     "type": "MOVIE",
@@ -361211,6 +361230,7 @@
     "kitsu_id": 49834,
     "livechart_id": 13134,
     "mal_id": 61425,
+    "anidb_id": 19277,
     "tmdb_show_id": 288551
   },
   {
@@ -373622,7 +373642,8 @@
     "type": "ONA",
     "anilist_id": 199436,
     "anime-planet_id": "shen-kong-bian",
-    "mal_id": 60574
+    "mal_id": 60574,
+    "anidb_id": 19841
   },
   {
     "type": "TV",
@@ -391762,6 +391783,7 @@
   {
     "type": "TV",
     "anilist_id": 202269,
+    "anidb_id": 19720,
     "mal_id": 62936
   },
   {
@@ -391782,7 +391804,8 @@
   },
   {
     "type": "TV",
-    "anilist_id": 196229
+    "anilist_id": 196229,
+    "mal_id": 62046
   },
   {
     "type": "TV",
@@ -395990,7 +396013,8 @@
     "anime-planet_id": "undead-unluck-season-2",
     "kitsu_id": 50413,
     "livechart_id": 13452,
-    "mal_id": 63177
+    "mal_id": 63177,
+    "anidb_id": 19793
   },
   {
     "type": "TV",
@@ -398818,7 +398842,8 @@
   {
     "type": "ONA",
     "anilist_id": 187594,
-    "kitsu_id": 50280
+    "kitsu_id": 50280,
+    "mal_id": 62723
   },
   {
     "type": "ONA",
@@ -401155,7 +401180,8 @@
   },
   {
     "type": "UNKNOWN",
-    "anilist_id": 198703
+    "anilist_id": 198703,
+    "mal_id": 62262
   },
   {
     "type": "SPECIAL",
@@ -407310,7 +407336,8 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 168245
+    "anilist_id": 168245,
+    "mal_id": 62751
   },
   {
     "type": "ONA",
@@ -409012,7 +409039,8 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 199410
+    "anilist_id": 199410,
+    "mal_id": 61562
   },
   {
     "type": "OVA",
