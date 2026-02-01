@@ -52729,6 +52729,7 @@
     "livechart_id": 11728,
     "mal_id": 4586,
     "simkl_id": 36919,
+    "imdb_id": "tt1584985",
     "tmdb_show_id": 26857,
     "tvdb_id": 397418,
     "tvdb_mappings": {
@@ -266878,7 +266879,8 @@
   },
   {
     "type": "UNKNOWN",
-    "anilist_id": 203129
+    "anilist_id": 203129,
+    "mal_id": 63021
   },
   {
     "type": "ONA",
@@ -273085,7 +273087,8 @@
     "anilist_id": 197543,
     "anime-planet_id": "bang-dream-ave-mujica-movie",
     "livechart_id": 13275,
-    "mal_id": 62270
+    "mal_id": 62270,
+    "anidb_id": 19829
   },
   {
     "type": "MOVIE",
@@ -280897,7 +280900,10 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 168252
+    "anilist_id": 168252,
+    "anidb_id": 19784,
+    "mal_id": 63164,
+    "tmdb_show_id": 281197
   },
   {
     "type": "ONA",
@@ -283690,6 +283696,7 @@
   {
     "type": "UNKNOWN",
     "anilist_id": 198946,
+    "anidb_id": 19581,
     "mal_id": 62513
   },
   {
@@ -290679,6 +290686,7 @@
   {
     "type": "MOVIE",
     "anilist_id": 198368,
+    "anidb_id": 19711,
     "imdb_id": "tt38201958",
     "mal_id": 62508,
     "tmdb_movie_id": 1542261
