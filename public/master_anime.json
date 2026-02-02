@@ -530,7 +530,10 @@
     "animenewsnetwork_id": 49,
     "anime-planet_id": "neon-genesis-evangelion",
     "anisearch_id": 345,
-    "imdb_id": "tt0112159",
+    "imdb_id": [
+      "tt0112159",
+      "tt12894100"
+    ],
     "kitsu_id": 21,
     "livechart_id": 3590,
     "mal_id": 30,
@@ -7057,6 +7060,7 @@
     "anisearch_id": 1301,
     "imdb_id": [
       "tt0169880",
+      "tt13616646",
       "tt28717062"
     ],
     "kitsu_id": 22,
@@ -7133,7 +7137,7 @@
     "animenewsnetwork_id": 899,
     "anime-planet_id": "future-boy-conan",
     "anisearch_id": 39,
-    "imdb_id": "tt8942902",
+    "imdb_id": "tt0077013",
     "kitsu_id": 276,
     "livechart_id": 5267,
     "mal_id": 302,
@@ -10398,7 +10402,7 @@
     },
     "tmdb_show_id": 35466,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e19"
     }
   },
   {
@@ -11243,7 +11247,7 @@
     },
     "tmdb_show_id": 35529,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e52"
     }
   },
   {
@@ -13623,7 +13627,7 @@
     },
     "tmdb_show_id": 26016,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e26"
     }
   },
   {
@@ -46394,7 +46398,7 @@
     "imdb_id": "tt10245786",
     "tmdb_show_id": 43032,
     "tvdb_mappings": {
-      "s1": "e1-e4"
+      "s1": ""
     }
   },
   {
@@ -49193,7 +49197,7 @@
     },
     "tmdb_show_id": 17017,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e52"
     }
   },
   {
@@ -50151,7 +50155,7 @@
     },
     "tmdb_show_id": 44547,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e3"
     }
   },
   {
@@ -50676,6 +50680,7 @@
     "simkl_id": 37545,
     "themoviedb_id": 56387,
     "tvdb_id": 79156,
+    "tmdb_movie_id": 109080,
     "tmdb_show_id": 56387,
     "tvdb_mappings": {
       "s0": "e5"
@@ -75933,6 +75938,7 @@
     "livechart_id": 11068,
     "mal_id": 5520,
     "simkl_id": 41139,
+    "imdb_id": "tt1172117",
     "tvdb_id": 262210,
     "tvdb_mappings": {
       "s3": "e1-e52"
@@ -77850,7 +77856,7 @@
     },
     "tmdb_show_id": 95710,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e25"
     }
   },
   {
@@ -79203,7 +79209,8 @@
     "livechart_id": 11755,
     "mal_id": 8436,
     "simkl_id": 41625,
-    "imdb_id": "tt19038036"
+    "imdb_id": "tt19038036",
+    "tmdb_show_id": 124144
   },
   {
     "type": "TV",
@@ -87875,7 +87882,7 @@
     },
     "tmdb_show_id": 43927,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e4"
     }
   },
   {
@@ -99429,7 +99436,7 @@
     "imdb_id": "tt11331986",
     "tmdb_show_id": 67171,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e25"
     }
   },
   {
@@ -122107,7 +122114,7 @@
     },
     "tmdb_show_id": 45306,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e13"
     }
   },
   {
@@ -125439,7 +125446,7 @@
     },
     "tmdb_show_id": 45306,
     "tvdb_mappings": {
-      "s2": ""
+      "s2": "e1-e13"
     }
   },
   {
@@ -127160,7 +127167,8 @@
     "kitsu_id": 5494,
     "mal_id": 8783,
     "simkl_id": 41634,
-    "themoviedb_id": 74037
+    "themoviedb_id": 74037,
+    "tmdb_movie_id": 74037
   },
   {
     "type": "TV",
@@ -148856,7 +148864,7 @@
     },
     "tmdb_show_id": 62513,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e12"
     }
   },
   {
@@ -156395,7 +156403,7 @@
     },
     "tmdb_show_id": 65774,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e12"
     }
   },
   {
@@ -257200,7 +257208,10 @@
     "imdb_id": "tt37431541",
     "kitsu_id": 50193,
     "livechart_id": 13069,
-    "mal_id": 61142,
+    "mal_id": [
+      61142,
+      62682
+    ],
     "simkl_id": 2731108,
     "themoviedb_id": 283880,
     "tvdb_id": 460974,
@@ -262675,7 +262686,8 @@
     "anidb_id": 19804,
     "anilist_id": 199366,
     "anime-planet_id": "zhongguo-qi-tan-2",
-    "mal_id": 60569
+    "mal_id": 60569,
+    "tmdb_show_id": 139162
   },
   {
     "type": "MOVIE",
@@ -262746,7 +262758,8 @@
     "anisearch_id": 20666,
     "kitsu_id": 50324,
     "mal_id": 60586,
-    "simkl_id": 2989926
+    "simkl_id": 2989926,
+    "tmdb_show_id": 281046
   },
   {
     "type": "TV",
@@ -262756,7 +262769,8 @@
     "anisearch_id": 21001,
     "kitsu_id": 50353,
     "livechart_id": 13375,
-    "mal_id": 62864
+    "mal_id": 62864,
+    "tmdb_show_id": 304126
   },
   {
     "type": "TV",
@@ -303770,7 +303784,8 @@
     "anilist_id": 205905,
     "kitsu_id": 50462,
     "mal_id": 62340,
-    "anidb_id": 19835
+    "anidb_id": 19835,
+    "tmdb_show_id": 281233
   },
   {
     "type": "ONA",
@@ -356384,7 +356399,7 @@
     "anime-planet_id": "oshiri-tantei",
     "livechart_id": 3183,
     "mal_id": 35656,
-    "anidb_id": 16946,
+    "anidb_id": 15084,
     "imdb_id": "tt14209702",
     "tmdb_show_id": 96117,
     "tvdb_id": 358138,
@@ -368614,7 +368629,9 @@
     "anilist_id": 201514,
     "livechart_id": 13377,
     "mal_id": 62876,
-    "anidb_id": 19690
+    "anidb_id": 19690,
+    "tmdb_show_id": 312849,
+    "tvdb_id": 470406
   },
   {
     "type": "SPECIAL",
@@ -373651,7 +373668,8 @@
     "anilist_id": 199436,
     "anime-planet_id": "shen-kong-bian",
     "mal_id": 60574,
-    "anidb_id": 19841
+    "anidb_id": 19841,
+    "tmdb_show_id": 283119
   },
   {
     "type": "TV",
