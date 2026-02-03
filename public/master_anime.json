@@ -46390,7 +46390,7 @@
     "mal_id": 1577,
     "simkl_id": 39500,
     "themoviedb_id": 43032,
-    "tvdb_id": 416781,
+    "tvdb_id": 80054,
     "season": {
       "tvdb": 1,
       "tmdb": 1
@@ -46398,7 +46398,7 @@
     "imdb_id": "tt10245786",
     "tmdb_show_id": 43032,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e4"
     }
   },
   {
@@ -222062,14 +222062,14 @@
     "mal_id": 49338,
     "simkl_id": 1678255,
     "themoviedb_id": 138546,
-    "tvdb_id": 414312,
+    "tvdb_id": 151281,
     "season": {
       "tvdb": 1,
       "tmdb": 1
     },
     "tmdb_show_id": 138546,
     "tvdb_mappings": {
-      "s1": ""
+      "s0": "e12-e14"
     }
   },
   {
@@ -257507,7 +257507,10 @@
     "kitsu_id": 49677,
     "livechart_id": 12729,
     "mal_id": 59176,
-    "simkl_id": 2735126
+    "simkl_id": 2735126,
+    "imdb_id": "tt38752562",
+    "tmdb_show_id": 286361,
+    "tvdb_id": 461457
   },
   {
     "type": "ONA",
@@ -356399,7 +356402,7 @@
     "anime-planet_id": "oshiri-tantei",
     "livechart_id": 3183,
     "mal_id": 35656,
-    "anidb_id": 15084,
+    "anidb_id": 16946,
     "imdb_id": "tt14209702",
     "tmdb_show_id": 96117,
     "tvdb_id": 358138,
