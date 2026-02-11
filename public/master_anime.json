@@ -1152,6 +1152,7 @@
       "tvdb": 0,
       "tmdb": 0
     },
+    "imdb_id": "tt0368520",
     "tmdb_mappings": {
       "s0": "e5-e7"
     },
@@ -51470,8 +51471,7 @@
     "season": {
       "tvdb": 1
     },
-    "tmdb_show_id": 65237,
-    "tvdb_id": 82139
+    "tmdb_movie_id": 117853
   },
   {
     "type": "OVA",
@@ -58124,6 +58124,7 @@
     "animenewsnetwork_id": 6138,
     "anime-planet_id": "capeta",
     "anisearch_id": 1523,
+    "imdb_id": "tt3488064",
     "kitsu_id": 355,
     "livechart_id": 5881,
     "mal_id": 388,
@@ -86936,14 +86937,14 @@
     "livechart_id": 9171,
     "mal_id": 2808,
     "simkl_id": 40410,
-    "tvdb_id": 279516,
+    "tvdb_id": 71682,
     "season": {
       "tvdb": 0
     },
     "imdb_id": "tt4774186",
     "tmdb_movie_id": 143830,
     "tvdb_mappings": {
-      "s1": "e1"
+      "s0": "e1"
     }
   },
   {
@@ -139635,7 +139636,11 @@
     ],
     "simkl_id": 45112,
     "imdb_id": "tt3411198",
-    "tmdb_show_id": 71919
+    "tmdb_show_id": 71919,
+    "tvdb_id": 277063,
+    "tvdb_mappings": {
+      "s1": "e1-e64"
+    }
   },
   {
     "type": "OVA",
@@ -155617,7 +155622,12 @@
     "kitsu_id": 10600,
     "livechart_id": 1407,
     "mal_id": 30039,
-    "simkl_id": 472996
+    "simkl_id": 472996,
+    "tmdb_show_id": 71919,
+    "tvdb_id": 277063,
+    "tvdb_mappings": {
+      "s2": "e1-e50"
+    }
   },
   {
     "type": "TV",
@@ -166704,6 +166714,7 @@
     "animenewsnetwork_id": 19749,
     "anime-planet_id": "nora-princess-and-stray-cat",
     "anisearch_id": 11057,
+    "imdb_id": "tt37884323",
     "kitsu_id": 11811,
     "livechart_id": 1984,
     "mal_id": 32447,
@@ -179445,7 +179456,12 @@
     "kitsu_id": 13314,
     "livechart_id": 2530,
     "mal_id": 34836,
-    "simkl_id": 656047
+    "simkl_id": 656047,
+    "tmdb_show_id": 71919,
+    "tvdb_id": 277063,
+    "tvdb_mappings": {
+      "s4": "e1-e52"
+    }
   },
   {
     "type": "ONA",
@@ -192458,7 +192474,12 @@
     "kitsu_id": 14116,
     "livechart_id": 8187,
     "mal_id": 36491,
-    "simkl_id": 769063
+    "simkl_id": 769063,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s1": "e1-e12"
+    }
   },
   {
     "type": "ONA",
@@ -194377,7 +194398,12 @@
     "kitsu_id": 41206,
     "livechart_id": 8191,
     "mal_id": 37176,
-    "simkl_id": 773451
+    "simkl_id": 773451,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s2": "e1-e12"
+    }
   },
   {
     "type": "ONA",
@@ -196310,7 +196336,12 @@
     "kitsu_id": 41031,
     "livechart_id": 3192,
     "mal_id": 37611,
-    "simkl_id": 792743
+    "simkl_id": 792743,
+    "tmdb_show_id": 71919,
+    "tvdb_id": 277063,
+    "tvdb_mappings": {
+      "s5": "e1-e8"
+    }
   },
   {
     "type": "SPECIAL",
@@ -196925,7 +196956,12 @@
     "kitsu_id": 41212,
     "livechart_id": 3268,
     "mal_id": 37739,
-    "simkl_id": 804421
+    "simkl_id": 804421,
+    "tmdb_show_id": 71919,
+    "tvdb_id": 277063,
+    "tvdb_mappings": {
+      "s6": "e1-e47"
+    }
   },
   {
     "type": "SPECIAL",
@@ -209075,7 +209111,12 @@
     "anisearch_id": 14991,
     "kitsu_id": 42665,
     "mal_id": 39178,
-    "simkl_id": 1079839
+    "simkl_id": 1079839,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s0": "e3-e5"
+    }
   },
   {
     "type": "TV",
@@ -210057,7 +210098,9 @@
       "tmdb": 2
     },
     "tmdb_show_id": 87473,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s2": "e1-e12"
+    }
   },
   {
     "type": "ONA",
@@ -212901,7 +212944,12 @@
     "kitsu_id": 42663,
     "livechart_id": 9542,
     "mal_id": 38436,
-    "simkl_id": 1213055
+    "simkl_id": 1213055,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s3": "e1-e12"
+    }
   },
   {
     "type": "TV",
@@ -230609,7 +230657,12 @@
     "kitsu_id": 45067,
     "livechart_id": 11683,
     "mal_id": 49701,
-    "simkl_id": 1782480
+    "simkl_id": 1782480,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s0": "e6-e18"
+    }
   },
   {
     "type": "ONA",
@@ -235503,7 +235556,11 @@
     "livechart_id": 11682,
     "mal_id": 51039,
     "simkl_id": 1972214,
-    "tmdb_show_id": 79481
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s5": "e1-e52"
+    }
   },
   {
     "type": "TV",
@@ -241254,7 +241311,12 @@
     "anisearch_id": 18481,
     "kitsu_id": 45949,
     "mal_id": 51038,
-    "simkl_id": 1957748
+    "simkl_id": 1957748,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s0": "e19-e21"
+    }
   },
   {
     "type": "ONA",
@@ -269402,12 +269464,17 @@
     "animecountdown_id": 2948532,
     "anime-planet_id": "star-detective-pretty-cure",
     "anisearch_id": 21033,
+    "imdb_id": "tt39047437",
     "kitsu_id": 50362,
     "mal_id": 63042,
     "simkl_id": 2948532,
-    "imdb_id": "tt39047437",
-    "tmdb_show_id": 306721,
+    "themoviedb_id": 306721,
     "tvdb_id": 470961,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 306721,
     "tvdb_mappings": {
       "s1": ""
     }
@@ -269920,8 +269987,13 @@
     "kitsu_id": 50237,
     "livechart_id": 13428,
     "mal_id": 62246,
-    "tmdb_show_id": 67063,
+    "themoviedb_id": 67063,
     "tvdb_id": 313488,
+    "season": {
+      "tvdb": 6,
+      "tmdb": 6
+    },
+    "tmdb_show_id": 67063,
     "tvdb_mappings": {
       "s6": ""
     }
@@ -298345,17 +298417,32 @@
   {
     "type": "ONA",
     "anilist_id": 168163,
-    "kitsu_id": 48062
+    "kitsu_id": 48062,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s5": "e53-e105"
+    }
   },
   {
     "type": "ONA",
     "anilist_id": 168164,
-    "kitsu_id": 48063
+    "kitsu_id": 48063,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s5": "e106-e157"
+    }
   },
   {
     "type": "ONA",
     "anilist_id": 196613,
-    "kitsu_id": 50105
+    "kitsu_id": 50105,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s5": "e158-e209"
+    }
   },
   {
     "type": "SPECIAL",
@@ -298669,7 +298756,12 @@
     "anime-planet_id": "fights-break-sphere-specials",
     "anisearch_id": 13245,
     "kitsu_id": 40595,
-    "mal_id": 36561
+    "mal_id": 36561,
+    "tmdb_show_id": 79481,
+    "tvdb_id": 337284,
+    "tvdb_mappings": {
+      "s0": "e1-e2"
+    }
   },
   {
     "type": "ONA",
@@ -368889,7 +368981,12 @@
     "anime-planet_id": "pororo-the-little-penguin-2",
     "anisearch_id": 11364,
     "kitsu_id": 9544,
-    "mal_id": 27451
+    "mal_id": 27451,
+    "tmdb_show_id": 19845,
+    "tvdb_id": 139251,
+    "tvdb_mappings": {
+      "s2": "e1-e52"
+    }
   },
   {
     "type": "TV",
@@ -368897,7 +368994,12 @@
     "anime-planet_id": "pororo-the-little-penguin-3",
     "anisearch_id": 11365,
     "kitsu_id": 9545,
-    "mal_id": 27455
+    "mal_id": 27455,
+    "tmdb_show_id": 19845,
+    "tvdb_id": 139251,
+    "tvdb_mappings": {
+      "s3": "e1-e52"
+    }
   },
   {
     "type": "TV",
@@ -368905,7 +369007,12 @@
     "anime-planet_id": "pororo-the-little-penguin-4",
     "anisearch_id": 11366,
     "kitsu_id": 9546,
-    "mal_id": 27457
+    "mal_id": 27457,
+    "tmdb_show_id": 19845,
+    "tvdb_id": 139251,
+    "tvdb_mappings": {
+      "s4": "e1-e26"
+    }
   },
   {
     "type": "TV",
@@ -368913,7 +369020,12 @@
     "anime-planet_id": "pororo-the-little-penguin-5",
     "anisearch_id": 11367,
     "kitsu_id": 9547,
-    "mal_id": 27459
+    "mal_id": 27459,
+    "tmdb_show_id": 19845,
+    "tvdb_id": 139251,
+    "tvdb_mappings": {
+      "s5": "e1-e26"
+    }
   },
   {
     "type": "TV",
@@ -368921,13 +369033,23 @@
     "anime-planet_id": "pororo-the-little-penguin-6",
     "anisearch_id": 11373,
     "kitsu_id": 40963,
-    "mal_id": 36530
+    "mal_id": 36530,
+    "tmdb_show_id": 19845,
+    "tvdb_id": 139251,
+    "tvdb_mappings": {
+      "s6": "e1-e26"
+    }
   },
   {
     "type": "TV",
     "anilist_id": 176084,
     "anime-planet_id": "pororo-the-little-penguin-7",
-    "mal_id": 48245
+    "mal_id": 48245,
+    "tmdb_show_id": 19845,
+    "tvdb_id": 139251,
+    "tvdb_mappings": {
+      "s7": "e1-e26"
+    }
   },
   {
     "type": "TV",

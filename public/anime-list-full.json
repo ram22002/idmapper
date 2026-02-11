@@ -47708,6 +47708,7 @@
     "animenewsnetwork_id": 6138,
     "anime-planet_id": "capeta",
     "anisearch_id": 1523,
+    "imdb_id": "tt3488064",
     "kitsu_id": 355,
     "livechart_id": 5881,
     "mal_id": 388,
@@ -140213,6 +140214,7 @@
     "animenewsnetwork_id": 19749,
     "anime-planet_id": "nora-princess-and-stray-cat",
     "anisearch_id": 11057,
+    "imdb_id": "tt37884323",
     "kitsu_id": 11811,
     "livechart_id": 1984,
     "mal_id": 32447,
@@ -228408,9 +228410,16 @@
     "animecountdown_id": 2948532,
     "anime-planet_id": "star-detective-pretty-cure",
     "anisearch_id": 21033,
+    "imdb_id": "tt39047437",
     "kitsu_id": 50362,
     "mal_id": 63042,
-    "simkl_id": 2948532
+    "simkl_id": 2948532,
+    "themoviedb_id": 306721,
+    "tvdb_id": 470961,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "ONA",
@@ -228909,7 +228918,13 @@
     "anisearch_id": 21097,
     "kitsu_id": 50237,
     "livechart_id": 13428,
-    "mal_id": 62246
+    "mal_id": 62246,
+    "themoviedb_id": 67063,
+    "tvdb_id": 313488,
+    "season": {
+      "tvdb": 6,
+      "tmdb": 6
+    }
   },
   {
     "type": "TV",
