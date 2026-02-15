@@ -43482,6 +43482,7 @@
       "tvdb": 0,
       "tmdb": 0
     },
+    "tmdb_movie_id": 626832,
     "tmdb_show_id": 19524,
     "tvdb_mappings": {
       "s0": ""
@@ -268022,7 +268023,10 @@
     "kitsu_id": 50137,
     "livechart_id": 13311,
     "mal_id": 62430,
-    "simkl_id": 2875716
+    "simkl_id": 2875716,
+    "imdb_id": "tt38267477",
+    "tmdb_show_id": 300112,
+    "tvdb_id": 467841
   },
   {
     "type": "MOVIE",
