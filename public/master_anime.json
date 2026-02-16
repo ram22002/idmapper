@@ -14962,7 +14962,10 @@
       "tmdb": 1
     },
     "imdb_id": "tt0107589",
-    "tmdb_movie_id": 301470,
+    "tmdb_movie_id": [
+      301470,
+      1310922
+    ],
     "tmdb_show_id": 92992,
     "tvdb_mappings": {
       "s1": ""
@@ -21808,6 +21811,7 @@
       "tvdb": 1,
       "tmdb": 1
     },
+    "imdb_id": "tt0102230",
     "tmdb_show_id": 43340,
     "tvdb_mappings": {
       "s1": ""
@@ -41435,7 +41439,9 @@
     "anisearch_id": 72,
     "kitsu_id": 3418,
     "mal_id": 4025,
-    "simkl_id": 40358
+    "simkl_id": 40358,
+    "imdb_id": "tt2173065",
+    "tmdb_show_id": 313585
   },
   {
     "type": "TV",
@@ -140500,7 +140506,7 @@
     "animenewsnetwork_id": 15542,
     "anime-planet_id": "hajime-no-ippo-rising",
     "anisearch_id": 8832,
-    "imdb_id": "tt0481256",
+    "imdb_id": "tt3514596",
     "kitsu_id": 7855,
     "livechart_id": 144,
     "mal_id": 19647,
@@ -179341,7 +179347,8 @@
     "kitsu_id": 13315,
     "livechart_id": 2523,
     "mal_id": 34818,
-    "simkl_id": 654767
+    "simkl_id": 654767,
+    "tmdb_show_id": 71743
   },
   {
     "type": "MOVIE",
@@ -188773,6 +188780,7 @@
     "livechart_id": 9367,
     "mal_id": 33704,
     "simkl_id": 720243,
+    "imdb_id": "tt9755018",
     "tmdb_show_id": 116753
   },
   {
@@ -225081,7 +225089,7 @@
     "animecountdown_id": 1554697,
     "anime-planet_id": "youkai-watch-2021",
     "anisearch_id": 16011,
-    "imdb_id": "tt3432210",
+    "imdb_id": "tt26765296",
     "kitsu_id": 44215,
     "livechart_id": 10436,
     "mal_id": 48365,
@@ -241990,7 +241998,7 @@
     },
     "tmdb_show_id": 63926,
     "tvdb_mappings": {
-      "s3": "e1-e12"
+      "s3": ""
     }
   },
   {
@@ -257098,7 +257106,7 @@
     },
     "imdb_id": "tt34680890",
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e5"
     }
   },
   {
@@ -260744,7 +260752,10 @@
     "imdb_id": "tt22248376",
     "kitsu_id": 49240,
     "livechart_id": 12860,
-    "mal_id": 59978,
+    "mal_id": [
+      56885,
+      59978
+    ],
     "simkl_id": 2595284,
     "themoviedb_id": 209867,
     "tvdb_id": 424536,
@@ -262247,7 +262258,8 @@
     "anidb_id": 19017,
     "anilist_id": 187429,
     "anime-planet_id": "ikari-no-daichi",
-    "mal_id": 61074
+    "mal_id": 61074,
+    "tmdb_movie_id": 1367199
   },
   {
     "type": "TV",
@@ -267891,9 +267903,7 @@
       "tmdb": 1
     },
     "tmdb_show_id": 299595,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "TV",
@@ -269174,7 +269184,8 @@
     "animecountdown_id": 2926056,
     "anime-planet_id": "jian-wang-3-shen-jianxin-de-365-tian",
     "mal_id": 60579,
-    "simkl_id": 2926056
+    "simkl_id": 2926056,
+    "tmdb_show_id": 305604
   },
   {
     "type": "MOVIE",
@@ -269961,7 +269972,8 @@
     "type": "MOVIE",
     "anidb_id": 19801,
     "anilist_id": 205081,
-    "anime-planet_id": "kaguya-sama-wa-kokurasetai-kanketsu-hen"
+    "anime-planet_id": "kaguya-sama-wa-kokurasetai-kanketsu-hen",
+    "mal_id": 63212
   },
   {
     "type": "TV",
