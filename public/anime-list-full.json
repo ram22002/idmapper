@@ -27293,10 +27293,12 @@
     "animenewsnetwork_id": 2251,
     "anime-planet_id": "heart-cocktail",
     "anisearch_id": 1608,
+    "imdb_id": "tt16436398",
     "kitsu_id": 9843,
     "livechart_id": 7279,
     "mal_id": 27693,
     "simkl_id": 41700,
+    "themoviedb_id": 222377,
     "tvdb_id": 414408,
     "season": {
       "tvdb": 1
@@ -39116,7 +39118,6 @@
     "livechart_id": 5832,
     "mal_id": 2616,
     "simkl_id": 37766,
-    "themoviedb_id": 54041,
     "season": {
       "tvdb": 1
     }
