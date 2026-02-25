@@ -24481,6 +24481,7 @@
     "animecountdown_id": 37619,
     "anime-planet_id": "bastof-syndrome",
     "anisearch_id": 45,
+    "imdb_id": "tt0838345",
     "kitsu_id": 2824,
     "livechart_id": 8253,
     "mal_id": 3151,
@@ -39798,6 +39799,7 @@
     "animenewsnetwork_id": 3979,
     "anime-planet_id": "wind-a-breath-of-heart",
     "anisearch_id": 2976,
+    "imdb_id": "tt2637542",
     "kitsu_id": 504,
     "livechart_id": 5893,
     "mal_id": [
@@ -39811,7 +39813,6 @@
       "tvdb": 1,
       "tmdb": 1
     },
-    "imdb_id": "tt2637542",
     "tmdb_show_id": 27816,
     "tvdb_mappings": {
       "s1": ""
@@ -83178,7 +83179,7 @@
     "animenewsnetwork_id": 8803,
     "anime-planet_id": "zoku-sayonara-zetsubou-sensei",
     "anisearch_id": 4590,
-    "imdb_id": "tt1169193",
+    "imdb_id": "tt1161699",
     "kitsu_id": 2871,
     "livechart_id": 3904,
     "mal_id": [
@@ -93079,7 +93080,7 @@
     "animenewsnetwork_id": 10805,
     "anime-planet_id": "zan-sayonara-zetsubou-sensei",
     "anisearch_id": 5373,
-    "imdb_id": "tt1169193",
+    "imdb_id": "tt1161699",
     "kitsu_id": 4537,
     "livechart_id": 3923,
     "mal_id": [
@@ -199872,12 +199873,18 @@
     "animecountdown_id": 867371,
     "anime-planet_id": "sparks-of-tomorrow",
     "anisearch_id": 13774,
+    "imdb_id": "tt38939446",
     "kitsu_id": 41923,
     "livechart_id": 3434,
     "simkl_id": 867371,
+    "themoviedb_id": 153217,
+    "tvdb_id": 407704,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
     "mal_id": 62856,
-    "tmdb_show_id": 153217,
-    "tvdb_id": 407704
+    "tmdb_show_id": 153217
   },
   {
     "type": "TV",
@@ -215661,6 +215668,7 @@
     "animecountdown_id": 1243211,
     "anime-planet_id": "tomica-kizuna-gattai-earth-granner",
     "anisearch_id": 15036,
+    "imdb_id": "tt37815628",
     "kitsu_id": 43039,
     "livechart_id": 9769,
     "mal_id": 41062,
@@ -224127,10 +224135,17 @@
     "animecountdown_id": 1527257,
     "anime-planet_id": "tai-ari-deshita-ojou-sama-wa-kakutou-game-nante-shinai",
     "anisearch_id": 15911,
+    "imdb_id": "tt37015024",
     "kitsu_id": 44021,
     "livechart_id": 10360,
     "mal_id": 46488,
-    "simkl_id": 1527257
+    "simkl_id": 1527257,
+    "themoviedb_id": 117120,
+    "tvdb_id": 402642,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "ONA",
@@ -234542,8 +234557,9 @@
     "imdb_id": "tt17677744,tt25010142",
     "livechart_id": 10878,
     "simkl_id": 1771537,
+    "tvdb_id": 284131,
     "season": {
-      "tvdb": 1
+      "tvdb": 0
     }
   },
   {
@@ -257219,10 +257235,17 @@
     "animecountdown_id": 2468452,
     "anime-planet_id": "sayonara-lara",
     "anisearch_id": 19300,
+    "imdb_id": "tt38049145",
     "kitsu_id": 48880,
     "livechart_id": 12668,
     "mal_id": 58878,
-    "simkl_id": 2468452
+    "simkl_id": 2468452,
+    "themoviedb_id": 295071,
+    "tvdb_id": 450228,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "SPECIAL",
@@ -257340,11 +257363,17 @@
     "animecountdown_id": 2474924,
     "anime-planet_id": "the-ghost-in-the-shell",
     "anisearch_id": 19292,
+    "imdb_id": "tt36517689",
     "kitsu_id": 48899,
     "livechart_id": 12679,
     "mal_id": 58929,
     "simkl_id": 2474924,
-    "imdb_id": "tt36517689",
+    "themoviedb_id": 255358,
+    "tvdb_id": 450475,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
     "tmdb_show_id": 255358
   },
   {
@@ -261913,7 +261942,13 @@
     "kitsu_id": 49335,
     "livechart_id": 12919,
     "mal_id": 60294,
-    "simkl_id": 2636368
+    "simkl_id": 2636368,
+    "themoviedb_id": 255492,
+    "tvdb_id": 447240,
+    "season": {
+      "tvdb": 0,
+      "tmdb": 0
+    }
   },
   {
     "type": "TV",
@@ -264102,8 +264137,13 @@
     "livechart_id": 13050,
     "mal_id": 61048,
     "simkl_id": 2721022,
-    "tmdb_show_id": 284029,
-    "tvdb_id": 460501
+    "themoviedb_id": 284029,
+    "tvdb_id": 460501,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 284029
   },
   {
     "type": "TV",
@@ -264255,13 +264295,18 @@
     "animecountdown_id": 2729520,
     "anime-planet_id": "i-want-to-love-you-till-your-dying-day",
     "anisearch_id": 20227,
+    "imdb_id": "tt36056731",
     "kitsu_id": 49607,
     "livechart_id": 13059,
     "mal_id": 61126,
     "simkl_id": 2729520,
-    "imdb_id": "tt36056731",
-    "tmdb_show_id": 285574,
-    "tvdb_id": 460899
+    "themoviedb_id": 285574,
+    "tvdb_id": 460899,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 285574
   },
   {
     "type": "TV",
@@ -264775,7 +264820,13 @@
     "kitsu_id": 49689,
     "livechart_id": 13095,
     "mal_id": 61240,
-    "simkl_id": 2735462
+    "simkl_id": 2735462,
+    "themoviedb_id": 286345,
+    "tvdb_id": 461544,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -265369,12 +265420,18 @@
     "animenewsnetwork_id": 35579,
     "anime-planet_id": "agents-of-the-four-seasons-dance-of-spring",
     "anisearch_id": 20450,
+    "imdb_id": "tt39267868",
     "kitsu_id": 49839,
     "livechart_id": 13136,
     "mal_id": 61443,
     "simkl_id": 2751798,
-    "tmdb_show_id": 288659,
-    "tvdb_id": 462446
+    "themoviedb_id": 288659,
+    "tvdb_id": 462446,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 288659
   },
   {
     "type": "SPECIAL",
@@ -265446,13 +265503,18 @@
     "animecountdown_id": 2754332,
     "anime-planet_id": "tenmaku-no-jaadugar",
     "anisearch_id": 21044,
+    "imdb_id": "tt39281887",
     "kitsu_id": 49851,
     "livechart_id": 13140,
     "mal_id": 61483,
     "simkl_id": 2754332,
-    "imdb_id": "tt39281887",
-    "tmdb_show_id": 288971,
-    "tvdb_id": 462561
+    "themoviedb_id": 288971,
+    "tvdb_id": 462561,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 288971
   },
   {
     "type": "MOVIE",
@@ -269299,10 +269361,17 @@
     "animenewsnetwork_id": 38002,
     "anime-planet_id": "love-unseen-beneath-the-clear-night-sky",
     "anisearch_id": 21018,
+    "imdb_id": "tt39304754",
     "kitsu_id": 50350,
     "livechart_id": 13391,
     "mal_id": 62936,
-    "simkl_id": 2934514
+    "simkl_id": 2934514,
+    "themoviedb_id": 309974,
+    "tvdb_id": 470520,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "MOVIE",
@@ -269446,7 +269515,13 @@
     "anisearch_id": 21022,
     "livechart_id": 13402,
     "mal_id": 63014,
-    "simkl_id": 2946324
+    "simkl_id": 2946324,
+    "themoviedb_id": 306790,
+    "tvdb_id": 470864,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "ONA",
@@ -269474,7 +269549,13 @@
     "kitsu_id": 50363,
     "livechart_id": 13404,
     "mal_id": 63016,
-    "simkl_id": 2947544
+    "simkl_id": 2947544,
+    "themoviedb_id": 306798,
+    "tvdb_id": 470953,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -269902,7 +269983,13 @@
   },
   {
     "type": "TV",
-    "anidb_id": 19791
+    "anidb_id": 19791,
+    "themoviedb_id": 309176,
+    "tvdb_id": 471946,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "MOVIE",
@@ -269953,9 +270040,16 @@
     "anilist_id": 204738,
     "animenewsnetwork_id": 38197,
     "anime-planet_id": "ruridragon",
+    "imdb_id": "tt39292927",
     "kitsu_id": 50418,
     "livechart_id": 13462,
-    "mal_id": 63188
+    "mal_id": 63188,
+    "themoviedb_id": 309381,
+    "tvdb_id": 472095,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -270272,7 +270366,13 @@
     "anisearch_id": 21172,
     "livechart_id": 13490,
     "mal_id": 63337,
-    "simkl_id": 2997994
+    "simkl_id": 2997994,
+    "themoviedb_id": 311842,
+    "tvdb_id": 472962,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -270281,7 +270381,13 @@
     "anime-planet_id": "world-is-dancing",
     "anisearch_id": 21173,
     "livechart_id": 13491,
-    "mal_id": 63347
+    "mal_id": 63347,
+    "themoviedb_id": 312020,
+    "tvdb_id": 473018,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -270380,6 +270486,15 @@
     "anidb_id": 19866,
     "animecountdown_id": 3007188,
     "simkl_id": 3007188
+  },
+  {
+    "anidb_id": 19876,
+    "themoviedb_id": 313068,
+    "tvdb_id": 473460,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "SPECIAL",
