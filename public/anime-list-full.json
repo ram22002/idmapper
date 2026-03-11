@@ -220168,6 +220168,7 @@
     "animenewsnetwork_id": 33453,
     "anime-planet_id": "inazuma-eleven-compilation-movie-densetsu-no-kickoff",
     "anisearch_id": 19753,
+    "imdb_id": "tt33318428",
     "kitsu_id": 49232,
     "livechart_id": 12816,
     "mal_id": 59709,
@@ -227728,7 +227729,13 @@
     "anisearch_id": 20962,
     "livechart_id": 13355,
     "mal_id": 62617,
-    "simkl_id": 2893984
+    "simkl_id": 2893984,
+    "themoviedb_id": 302051,
+    "tvdb_id": 468809,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -227746,7 +227753,13 @@
     "kitsu_id": 50253,
     "livechart_id": 13255,
     "mal_id": 62005,
-    "simkl_id": 2893986
+    "simkl_id": 2893986,
+    "themoviedb_id": 296933,
+    "tvdb_id": 471395,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "MOVIE",
@@ -227828,7 +227841,11 @@
     "anisearch_id": 20986,
     "livechart_id": 13364,
     "mal_id": 62753,
-    "simkl_id": 2901666
+    "simkl_id": 2901666,
+    "tvdb_id": 469231,
+    "season": {
+      "tvdb": 1
+    }
   },
   {
     "type": "ONA",
@@ -228134,7 +228151,13 @@
     "anisearch_id": 21055,
     "kitsu_id": 50332,
     "livechart_id": 13400,
-    "simkl_id": 2918498
+    "simkl_id": 2918498,
+    "themoviedb_id": 304577,
+    "tvdb_id": 470050,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -228471,6 +228494,7 @@
     "livechart_id": 13398,
     "mal_id": 62983,
     "simkl_id": 2941080,
+    "themoviedb_id": 315816,
     "tvdb_id": 471300,
     "season": {
       "tvdb": 1
@@ -228512,6 +228536,7 @@
     "animenewsnetwork_id": 38055,
     "anime-planet_id": "pardon-the-intrusion-im-home",
     "anisearch_id": 21022,
+    "imdb_id": "tt40548626",
     "livechart_id": 13402,
     "mal_id": 63014,
     "simkl_id": 2946324,
@@ -228794,7 +228819,14 @@
   },
   {
     "type": "TV",
-    "anidb_id": 19765
+    "anidb_id": 19765,
+    "imdb_id": "tt39181351",
+    "themoviedb_id": 297903,
+    "tvdb_id": 471609,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "MOVIE",
@@ -229487,7 +229519,13 @@
     "anime-planet_id": "onegai-aipri",
     "anisearch_id": 21193,
     "livechart_id": 13492,
-    "mal_id": 63352
+    "mal_id": 63352,
+    "themoviedb_id": 312123,
+    "tvdb_id": 474655,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "ONA",
@@ -229559,6 +229597,7 @@
     "animenewsnetwork_id": 38382,
     "anime-planet_id": "nippon-sangoku",
     "anisearch_id": 21198,
+    "imdb_id": "tt40548519",
     "mal_id": 63375,
     "simkl_id": 3006106,
     "themoviedb_id": 312474,
@@ -229710,6 +229749,38 @@
   {
     "anidb_id": 19901,
     "tvdb_id": 471791,
+    "season": {
+      "tvdb": 1
+    }
+  },
+  {
+    "anidb_id": 19907,
+    "themoviedb_id": 314954,
+    "tvdb_id": 474488,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
+  },
+  {
+    "anidb_id": 19908,
+    "tvdb_id": 474294,
+    "season": {
+      "tvdb": 1
+    }
+  },
+  {
+    "anidb_id": 19909,
+    "themoviedb_id": 315054,
+    "tvdb_id": 474490,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
+  },
+  {
+    "anidb_id": 19912,
+    "tvdb_id": 474691,
     "season": {
       "tvdb": 1
     }
