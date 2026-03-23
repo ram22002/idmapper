@@ -224679,6 +224679,7 @@
       "tvdb": 1,
       "tmdb": 1
     },
+    "tmdb_movie_id": 1215081,
     "tmdb_show_id": 117945,
     "tvdb_mappings": {
       "s1": ""
@@ -265945,7 +265946,7 @@
     },
     "tmdb_show_id": 259544,
     "tvdb_mappings": {
-      "s1": "e14-"
+      "s1": "e14-e26"
     }
   },
   {
@@ -268996,7 +268997,7 @@
     },
     "tmdb_show_id": 299743,
     "tvdb_mappings": {
-      "s1": "e1-e12"
+      "s1": ""
     }
   },
   {
@@ -269722,7 +269723,7 @@
     },
     "tmdb_show_id": 304577,
     "tvdb_mappings": {
-      "s1": "e1-e8"
+      "s1": ""
     }
   },
   {
@@ -270041,9 +270042,7 @@
     "season": {
       "tvdb": 1
     },
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "TV",
@@ -270229,9 +270228,7 @@
       "tmdb": 1
     },
     "tmdb_show_id": 306721,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "ONA",
@@ -271032,9 +271029,7 @@
       "tmdb": 1
     },
     "tmdb_show_id": 304126,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "TV",
@@ -271495,9 +271490,7 @@
       "tmdb": 1
     },
     "tmdb_show_id": 312822,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "SPECIAL",
