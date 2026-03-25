@@ -120059,6 +120059,7 @@
     "livechart_id": 350,
     "mal_id": 20963,
     "simkl_id": 45586,
+    "themoviedb_id": 405461,
     "tvdb_id": 323054,
     "season": {
       "tvdb": 0
@@ -128725,6 +128726,7 @@
     "livechart_id": 11559,
     "mal_id": 28293,
     "simkl_id": 433224,
+    "themoviedb_id": 506762,
     "tvdb_id": 323054,
     "season": {
       "tvdb": 0
@@ -228132,6 +228134,7 @@
     "livechart_id": 13364,
     "mal_id": 62753,
     "simkl_id": 2901666,
+    "themoviedb_id": 303060,
     "tvdb_id": 469231,
     "season": {
       "tvdb": 1
@@ -230365,6 +230368,8 @@
     "type": "ONA",
     "anidb_id": 19912,
     "anime-planet_id": "dandelion",
+    "imdb_id": "tt40356933",
+    "themoviedb_id": 316973,
     "tvdb_id": 474691,
     "season": {
       "tvdb": 1

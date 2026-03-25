@@ -142716,6 +142716,7 @@
     "livechart_id": 350,
     "mal_id": 20963,
     "simkl_id": 45586,
+    "themoviedb_id": 405461,
     "tvdb_id": 323054,
     "season": {
       "tvdb": 0
@@ -153222,6 +153223,7 @@
     "livechart_id": 11559,
     "mal_id": 28293,
     "simkl_id": 433224,
+    "themoviedb_id": 506762,
     "tvdb_id": 323054,
     "season": {
       "tvdb": 0
@@ -269357,6 +269359,7 @@
     "livechart_id": 13364,
     "mal_id": 62753,
     "simkl_id": 2901666,
+    "themoviedb_id": 303060,
     "tvdb_id": 469231,
     "season": {
       "tvdb": 1
@@ -271823,6 +271826,8 @@
     "type": "ONA",
     "anidb_id": 19912,
     "anime-planet_id": "dandelion",
+    "imdb_id": "tt40356933",
+    "themoviedb_id": 316973,
     "tvdb_id": 474691,
     "season": {
       "tvdb": 1
@@ -297158,7 +297163,12 @@
     "type": "UNKNOWN",
     "anilist_id": 203275,
     "livechart_id": 13412,
-    "mal_id": 63045
+    "mal_id": 63045,
+    "anidb_id": 19751,
+    "tvdb_id": 471128,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -307287,7 +307297,8 @@
   {
     "type": "SPECIAL",
     "anilist_id": 206889,
-    "livechart_id": 13501
+    "livechart_id": 13501,
+    "mal_id": 63411
   },
   {
     "type": "SPECIAL",
@@ -328486,7 +328497,8 @@
   },
   {
     "type": "TV",
-    "anilist_id": 198413
+    "anilist_id": 198413,
+    "mal_id": 62231
   },
   {
     "type": "TV",
@@ -358931,7 +358943,8 @@
   },
   {
     "type": "TV",
-    "anilist_id": 199486
+    "anilist_id": 199486,
+    "mal_id": 61914
   },
   {
     "type": "TV",
@@ -381341,7 +381354,12 @@
     "kitsu_id": 50139,
     "livechart_id": 13312,
     "mal_id": 62435,
-    "anidb_id": 19569
+    "anidb_id": 19569,
+    "tmdb_show_id": 300267,
+    "tvdb_id": 467882,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "SPECIAL",
@@ -400035,7 +400053,8 @@
     "type": "TV",
     "anilist_id": 186150,
     "anime-planet_id": "kung-fu-wa",
-    "mal_id": 55219
+    "mal_id": 55219,
+    "anidb_id": 19945
   },
   {
     "type": "ONA",
@@ -406984,7 +407003,9 @@
     "anisearch_id": 20969,
     "livechart_id": 13337,
     "mal_id": 62523,
-    "simkl_id": 3010580
+    "simkl_id": 3010580,
+    "anidb_id": 19875,
+    "tmdb_show_id": 301127
   },
   {
     "type": "SPECIAL",
@@ -416396,7 +416417,10 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 186834
+    "anilist_id": 186834,
+    "anidb_id": 19781,
+    "mal_id": 62911,
+    "tmdb_show_id": 156571
   },
   {
     "type": "ONA",
