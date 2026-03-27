@@ -268145,6 +268145,7 @@
       "tvdb": 1,
       "tmdb": 1
     },
+    "imdb_id": "tt37968925",
     "tmdb_show_id": 298754,
     "tvdb_mappings": {
       "s1": ""
@@ -270047,6 +270048,7 @@
     "season": {
       "tvdb": 1
     },
+    "tmdb_show_id": 310330,
     "tvdb_mappings": {}
   },
   {
@@ -308841,7 +308843,8 @@
     "type": "TV",
     "anilist_id": 209224,
     "livechart_id": 13547,
-    "mal_id": 63706
+    "mal_id": 63706,
+    "anidb_id": 19943
   },
   {
     "type": "TV",
