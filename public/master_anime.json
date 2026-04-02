@@ -58699,7 +58699,9 @@
     "anisearch_id": 2495,
     "kitsu_id": 9408,
     "mal_id": 23699,
-    "simkl_id": 37343
+    "simkl_id": 37343,
+    "imdb_id": "tt38279803",
+    "tmdb_movie_id": 1545925
   },
   {
     "type": "OVA",
@@ -105630,7 +105632,7 @@
     "animenewsnetwork_id": 21941,
     "anime-planet_id": "high-school-kimengumi-movie",
     "anisearch_id": 6200,
-    "imdb_id": "tt0303267",
+    "imdb_id": "tt11898186",
     "kitsu_id": 4361,
     "livechart_id": 11978,
     "mal_id": 5956,
@@ -105641,6 +105643,7 @@
       "tvdb": 0,
       "tmdb": 0
     },
+    "tmdb_movie_id": 499120,
     "tmdb_show_id": 63265,
     "tvdb_mappings": {
       "s0": "e1"
@@ -114966,6 +114969,7 @@
       "tvdb": 0,
       "tmdb": 0
     },
+    "imdb_id": "tt6163032",
     "tmdb_show_id": 31910,
     "tvdb_mappings": {
       "s0": "e6"
@@ -224201,7 +224205,8 @@
     "kitsu_id": 43912,
     "livechart_id": 10316,
     "mal_id": 45169,
-    "simkl_id": 1528293
+    "simkl_id": 1528293,
+    "tmdb_show_id": 115042
   },
   {
     "type": "ONA",
@@ -229245,7 +229250,8 @@
     "livechart_id": 10700,
     "mal_id": 49841,
     "simkl_id": 1689327,
-    "imdb_id": "tt27655187"
+    "imdb_id": "tt27655187",
+    "tmdb_show_id": 128797
   },
   {
     "type": "ONA",
@@ -259430,7 +259436,10 @@
     "simkl_id": 2529412,
     "imdb_id": "tt38363695",
     "tmdb_show_id": 261780,
-    "tvdb_id": 452801
+    "tvdb_id": 452801,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -260224,7 +260233,9 @@
     "livechart_id": 12814,
     "mal_id": 59708,
     "simkl_id": 2561864,
-    "tmdb_show_id": 72517
+    "tmdb_show_id": 72517,
+    "tvdb_id": 329822,
+    "tvdb_mappings": {}
   },
   {
     "type": "TV",
@@ -266263,6 +266274,7 @@
     "kitsu_id": 6709,
     "livechart_id": 8390,
     "mal_id": 12347,
+    "imdb_id": "tt0109633",
     "tvdb_id": 73312,
     "tvdb_mappings": {
       "s3": "e1-e5"
@@ -266583,7 +266595,12 @@
     "kitsu_id": 49983,
     "livechart_id": 12888,
     "mal_id": 61831,
-    "simkl_id": 2808584
+    "simkl_id": 2808584,
+    "tmdb_show_id": 274671,
+    "tvdb_id": 455684,
+    "tvdb_mappings": {
+      "s2": ""
+    }
   },
   {
     "type": "TV",
@@ -271508,7 +271525,8 @@
     "anilist_id": 185870,
     "anime-planet_id": "how-dare-you-2nd-season",
     "kitsu_id": 49531,
-    "mal_id": 60191
+    "mal_id": 60191,
+    "tmdb_show_id": 256783
   },
   {
     "type": "ONA",
@@ -271924,7 +271942,8 @@
     "anilist_id": 207534,
     "animecountdown_id": 3038248,
     "mal_id": 63439,
-    "simkl_id": 3038248
+    "simkl_id": 3038248,
+    "tmdb_show_id": 315088
   },
   {
     "type": "ONA",
@@ -271935,13 +271954,15 @@
     "anisearch_id": 18761,
     "kitsu_id": 50347,
     "mal_id": 40994,
-    "simkl_id": 3038250
+    "simkl_id": 3038250,
+    "tmdb_show_id": 103084
   },
   {
     "type": "ONA",
     "anidb_id": 19923,
     "anilist_id": 206358,
-    "mal_id": 62280
+    "mal_id": 62280,
+    "tmdb_show_id": 235808
   },
   {
     "type": "TV",
@@ -272001,7 +272022,8 @@
     "animecountdown_id": 3046160,
     "anime-planet_id": "paws-palaces",
     "mal_id": 61640,
-    "simkl_id": 3046160
+    "simkl_id": 3046160,
+    "tmdb_show_id": 306296
   },
   {
     "type": "ONA",
@@ -272051,14 +272073,16 @@
     "anidb_id": 19945,
     "anilist_id": 186150,
     "anime-planet_id": "kung-fu-wa",
-    "mal_id": 55219
+    "mal_id": 55219,
+    "tmdb_show_id": 205953
   },
   {
     "type": "ONA",
     "anidb_id": 19946,
     "anilist_id": 206270,
     "anime-planet_id": "the-demon-hunter-3",
-    "mal_id": 62651
+    "mal_id": 62651,
+    "tmdb_show_id": 229192
   },
   {
     "type": "ONA",
