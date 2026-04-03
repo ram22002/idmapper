@@ -259246,7 +259246,11 @@
     "anisearch_id": 19498,
     "livechart_id": 12775,
     "mal_id": 59415,
-    "simkl_id": 2526390
+    "simkl_id": 2526390,
+    "tvdb_id": 452665,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -259832,7 +259836,13 @@
     "kitsu_id": 49123,
     "livechart_id": 12799,
     "mal_id": 59551,
-    "simkl_id": 2541658
+    "simkl_id": 2541658,
+    "imdb_id": "tt37182080",
+    "tmdb_show_id": 274622,
+    "tvdb_id": 453319,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -260384,7 +260394,10 @@
     "simkl_id": 2573730,
     "imdb_id": "tt33334216",
     "tmdb_show_id": 270603,
-    "tvdb_id": 453028
+    "tvdb_id": 453028,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -260461,7 +260474,12 @@
     "anisearch_id": 19585,
     "kitsu_id": 49196,
     "mal_id": 59787,
-    "simkl_id": 2577398
+    "simkl_id": 2577398,
+    "tmdb_show_id": 305313,
+    "tvdb_id": 470269,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -261046,7 +261064,10 @@
     "simkl_id": 2599572,
     "imdb_id": "tt36593277",
     "tmdb_show_id": 273467,
-    "tvdb_id": 455164
+    "tvdb_id": 455164,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -262083,7 +262104,12 @@
     "kitsu_id": 49338,
     "livechart_id": 12923,
     "mal_id": 60301,
-    "simkl_id": 2637422
+    "simkl_id": 2637422,
+    "tmdb_show_id": 277369,
+    "tvdb_id": 456731,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -263088,7 +263114,11 @@
     "anisearch_id": 19988,
     "livechart_id": 12982,
     "mal_id": 60549,
-    "simkl_id": 2665962
+    "simkl_id": 2665962,
+    "tvdb_id": 458008,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -263369,7 +263399,11 @@
     "mal_id": 60637,
     "simkl_id": 2671732,
     "imdb_id": "tt39311004",
-    "tmdb_show_id": 287075
+    "tmdb_show_id": 287075,
+    "tvdb_id": 458309,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "MOVIE",
@@ -263536,7 +263570,12 @@
     "kitsu_id": 49484,
     "livechart_id": 13009,
     "mal_id": 60714,
-    "simkl_id": 2679340
+    "simkl_id": 2679340,
+    "tmdb_show_id": 281334,
+    "tvdb_id": 458625,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -263592,7 +263631,12 @@
     "anisearch_id": 20048,
     "livechart_id": 13012,
     "mal_id": 60739,
-    "simkl_id": 2682274
+    "simkl_id": 2682274,
+    "tmdb_show_id": 283703,
+    "tvdb_id": 458778,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -263940,7 +263984,10 @@
     "simkl_id": 2701194,
     "imdb_id": "tt39123061",
     "tmdb_show_id": 283428,
-    "tvdb_id": 459627
+    "tvdb_id": 459627,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -263974,7 +264021,12 @@
     "anisearch_id": 20172,
     "livechart_id": 13033,
     "mal_id": 60948,
-    "simkl_id": 2706956
+    "simkl_id": 2706956,
+    "tmdb_show_id": 283692,
+    "tvdb_id": 459942,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -264122,7 +264174,12 @@
     "kitsu_id": 49592,
     "livechart_id": 13041,
     "mal_id": 61013,
-    "simkl_id": 2716146
+    "simkl_id": 2716146,
+    "tmdb_show_id": 284568,
+    "tvdb_id": 460313,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -264134,7 +264191,12 @@
     "kitsu_id": 49564,
     "livechart_id": 13043,
     "mal_id": 61014,
-    "simkl_id": 2716148
+    "simkl_id": 2716148,
+    "tmdb_show_id": 284580,
+    "tvdb_id": 460309,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -264148,7 +264210,10 @@
     "mal_id": 61015,
     "simkl_id": 2716150,
     "tmdb_show_id": 284563,
-    "tvdb_id": 460310
+    "tvdb_id": 460310,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -264196,7 +264261,12 @@
     "anisearch_id": 20190,
     "livechart_id": 13047,
     "mal_id": 61035,
-    "simkl_id": 2719122
+    "simkl_id": 2719122,
+    "tmdb_show_id": 284751,
+    "tvdb_id": 460416,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "MOVIE",
@@ -264336,7 +264406,11 @@
     "anisearch_id": 20215,
     "livechart_id": 13053,
     "mal_id": 61073,
-    "simkl_id": 2723914
+    "simkl_id": 2723914,
+    "tvdb_id": 460616,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -264489,7 +264563,12 @@
     "anisearch_id": 20267,
     "livechart_id": 13066,
     "mal_id": 61135,
-    "simkl_id": 2730404
+    "simkl_id": 2730404,
+    "tmdb_show_id": 285623,
+    "tvdb_id": 460935,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -264502,7 +264581,10 @@
     "mal_id": 61140,
     "simkl_id": 2731104,
     "tmdb_show_id": 285710,
-    "tvdb_id": 460979
+    "tvdb_id": 460979,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "MOVIE",
@@ -264599,7 +264681,12 @@
     "anime-planet_id": "a-tale-of-the-secret-saint",
     "anisearch_id": 20325,
     "livechart_id": 13073,
-    "mal_id": 61153
+    "mal_id": 61153,
+    "tmdb_show_id": 285899,
+    "tvdb_id": 461059,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -264638,7 +264725,11 @@
     "mal_id": 61169,
     "simkl_id": 2733606,
     "imdb_id": "tt37532893",
-    "tmdb_show_id": 285993
+    "tmdb_show_id": 285993,
+    "tvdb_id": 461194,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -264709,7 +264800,10 @@
     "simkl_id": 2734214,
     "imdb_id": "tt38691315",
     "tmdb_show_id": 286236,
-    "tvdb_id": 461372
+    "tvdb_id": 461372,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "MOVIE",
@@ -264832,7 +264926,10 @@
     "simkl_id": 2735126,
     "imdb_id": "tt38752562",
     "tmdb_show_id": 286361,
-    "tvdb_id": 461457
+    "tvdb_id": 461457,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -265048,7 +265145,12 @@
     "kitsu_id": 50244,
     "livechart_id": 13106,
     "mal_id": 61280,
-    "simkl_id": 2990896
+    "simkl_id": 2990896,
+    "tmdb_show_id": 287028,
+    "tvdb_id": 461714,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -265090,7 +265192,12 @@
     "anisearch_id": 20351,
     "livechart_id": 13114,
     "mal_id": 61301,
-    "simkl_id": 2747896
+    "simkl_id": 2747896,
+    "tmdb_show_id": 287242,
+    "tvdb_id": 461832,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -265350,6 +265457,7 @@
     "livechart_id": 13110,
     "mal_id": 61293,
     "simkl_id": 2747930,
+    "tmdb_show_id": 287202,
     "tvdb_id": 461883,
     "tvdb_mappings": {
       "s1": "e1-e5"
@@ -265402,7 +265510,10 @@
     "simkl_id": 2747938,
     "imdb_id": "tt35346410",
     "tmdb_show_id": 279710,
-    "tvdb_id": 457902
+    "tvdb_id": 457902,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -265510,7 +265621,11 @@
     "livechart_id": 13134,
     "mal_id": 61425,
     "simkl_id": 3005066,
-    "tmdb_show_id": 288551
+    "tmdb_show_id": 288551,
+    "tvdb_id": 462400,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "SPECIAL",
@@ -265559,7 +265674,12 @@
     "kitsu_id": 49679,
     "livechart_id": 13091,
     "mal_id": 61206,
-    "simkl_id": 2832434
+    "simkl_id": 2832434,
+    "tmdb_show_id": 286487,
+    "tvdb_id": 461487,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -265605,7 +265725,12 @@
     "kitsu_id": 49849,
     "livechart_id": 13138,
     "mal_id": 61461,
-    "simkl_id": 2754036
+    "simkl_id": 2754036,
+    "tmdb_show_id": 288794,
+    "tvdb_id": 462478,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -265709,7 +265834,10 @@
     "simkl_id": 2756474,
     "imdb_id": "tt37729351",
     "tmdb_show_id": 285818,
-    "tvdb_id": 462598
+    "tvdb_id": 462598,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -265857,7 +265985,12 @@
     "kitsu_id": 49877,
     "livechart_id": 13150,
     "mal_id": 61578,
-    "simkl_id": 2764258
+    "simkl_id": 2764258,
+    "tmdb_show_id": 283938,
+    "tvdb_id": 463051,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -266068,7 +266201,12 @@
     "kitsu_id": 49913,
     "livechart_id": 13166,
     "mal_id": 61686,
-    "simkl_id": 2779584
+    "simkl_id": 2779584,
+    "tmdb_show_id": 286346,
+    "tvdb_id": 463578,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -266080,7 +266218,12 @@
     "kitsu_id": 49912,
     "livechart_id": 13167,
     "mal_id": 61687,
-    "simkl_id": 2779586
+    "simkl_id": 2779586,
+    "tmdb_show_id": 288590,
+    "tvdb_id": 463583,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "anidb_id": 19330,
@@ -266291,7 +266434,12 @@
     "kitsu_id": 50197,
     "livechart_id": 13057,
     "mal_id": 61107,
-    "simkl_id": 2796460
+    "simkl_id": 2796460,
+    "tmdb_show_id": 301747,
+    "tvdb_id": 469213,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -266328,7 +266476,11 @@
     "anime-planet_id": "gacha-girls-corps",
     "livechart_id": 13175,
     "mal_id": 61756,
-    "simkl_id": 2797648
+    "simkl_id": 2797648,
+    "tvdb_id": 464221,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -266339,7 +266491,12 @@
     "anime-planet_id": "im-a-curse-crafter-and-i-dont-need-an-s-rank-party",
     "livechart_id": 13174,
     "mal_id": 61754,
-    "simkl_id": 2797650
+    "simkl_id": 2797650,
+    "tmdb_show_id": 292733,
+    "tvdb_id": 464219,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -266352,7 +266509,12 @@
     "kitsu_id": 49954,
     "livechart_id": 13176,
     "mal_id": 61758,
-    "simkl_id": 2798578
+    "simkl_id": 2798578,
+    "tmdb_show_id": 292731,
+    "tvdb_id": 464220,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -266547,7 +266709,12 @@
     "anisearch_id": 20646,
     "kitsu_id": 49978,
     "mal_id": 61814,
-    "simkl_id": 2807370
+    "simkl_id": 2807370,
+    "tmdb_show_id": 293489,
+    "tvdb_id": 464625,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -266613,7 +266780,12 @@
     "kitsu_id": 49984,
     "livechart_id": 13193,
     "mal_id": 61839,
-    "simkl_id": 2808634
+    "simkl_id": 2808634,
+    "tmdb_show_id": 293697,
+    "tvdb_id": 464717,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -266735,7 +266907,11 @@
     "anidb_id": 19397,
     "anilist_id": 194724,
     "anisearch_id": 20710,
-    "mal_id": 61872
+    "mal_id": 61872,
+    "tvdb_id": 464933,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -267285,7 +267461,10 @@
     "mal_id": 61999,
     "simkl_id": 2831382,
     "tmdb_show_id": 295420,
-    "tvdb_id": 465542
+    "tvdb_id": 465542,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -267322,7 +267501,10 @@
     "simkl_id": 2832222,
     "imdb_id": "tt37532356",
     "tmdb_show_id": 260463,
-    "tvdb_id": 452711
+    "tvdb_id": 452711,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "SPECIAL",
@@ -267335,7 +267517,12 @@
     "kitsu_id": 50067,
     "livechart_id": 13234,
     "mal_id": 62002,
-    "simkl_id": 2832224
+    "simkl_id": 2832224,
+    "tmdb_show_id": 295908,
+    "tvdb_id": 465565,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "SPECIAL",
@@ -267352,7 +267539,12 @@
     "anisearch_id": 20745,
     "livechart_id": 13235,
     "mal_id": 62018,
-    "simkl_id": 2832304
+    "simkl_id": 2832304,
+    "tmdb_show_id": 295751,
+    "tvdb_id": 465639,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -267367,7 +267559,10 @@
     "simkl_id": 2832388,
     "imdb_id": "tt37542850",
     "tmdb_show_id": 295752,
-    "tvdb_id": 465675
+    "tvdb_id": 465675,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -267415,7 +267610,10 @@
     "simkl_id": 2832436,
     "imdb_id": "tt37562288",
     "tmdb_show_id": 295840,
-    "tvdb_id": 465707
+    "tvdb_id": 465707,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -267464,7 +267662,12 @@
     "kitsu_id": 50035,
     "livechart_id": 13241,
     "mal_id": 62048,
-    "simkl_id": 2833322
+    "simkl_id": 2833322,
+    "tmdb_show_id": 295999,
+    "tvdb_id": 465787,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "MOVIE",
@@ -267502,7 +267705,10 @@
     "simkl_id": 2833326,
     "imdb_id": "tt17351512",
     "tmdb_show_id": 296870,
-    "tvdb_id": 465799
+    "tvdb_id": 465799,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -267514,7 +267720,12 @@
     "anisearch_id": 20792,
     "livechart_id": 13244,
     "mal_id": 62051,
-    "simkl_id": 2833328
+    "simkl_id": 2833328,
+    "tmdb_show_id": 296101,
+    "tvdb_id": 465802,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "MOVIE",
@@ -267543,7 +267754,12 @@
     "anisearch_id": 20768,
     "kitsu_id": 50041,
     "mal_id": 62068,
-    "simkl_id": 2837598
+    "simkl_id": 2837598,
+    "tmdb_show_id": 296232,
+    "tvdb_id": 465925,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -267569,7 +267785,10 @@
     "mal_id": 62076,
     "imdb_id": "tt37614297",
     "tmdb_show_id": 296286,
-    "tvdb_id": 465973
+    "tvdb_id": 465973,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -267642,7 +267861,12 @@
     "anime-planet_id": "the-frontier-lord-begins-with-zero-subjects",
     "kitsu_id": 50049,
     "livechart_id": 13249,
-    "mal_id": 62078
+    "mal_id": 62078,
+    "tmdb_show_id": 296437,
+    "tvdb_id": 465987,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -267655,7 +267879,11 @@
     "kitsu_id": 50048,
     "livechart_id": 13250,
     "mal_id": 62080,
-    "simkl_id": 2838530
+    "simkl_id": 2838530,
+    "tvdb_id": 465988,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -267706,7 +267934,10 @@
     "mal_id": 62100,
     "simkl_id": 2839390,
     "tmdb_show_id": 296551,
-    "tvdb_id": 470384
+    "tvdb_id": 470384,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -268235,7 +268466,12 @@
     "kitsu_id": 50108,
     "livechart_id": 13289,
     "mal_id": 62331,
-    "simkl_id": 2865480
+    "simkl_id": 2865480,
+    "tmdb_show_id": 300126,
+    "tvdb_id": 467209,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -269386,7 +269622,11 @@
     "kitsu_id": 50261,
     "livechart_id": 13363,
     "mal_id": 62696,
-    "simkl_id": 2899118
+    "simkl_id": 2899118,
+    "tvdb_id": 469167,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -269508,7 +269748,11 @@
     "anisearch_id": 20992,
     "livechart_id": 13367,
     "mal_id": 62808,
-    "simkl_id": 2905686
+    "simkl_id": 2905686,
+    "tvdb_id": 469352,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -269570,10 +269814,7 @@
       "tvdb": 1,
       "tmdb": 1
     },
-    "tmdb_show_id": 303460,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tmdb_show_id": 303460
   },
   {
     "type": "TV",
@@ -269627,7 +269868,10 @@
     "mal_id": 62852,
     "simkl_id": 2909166,
     "tmdb_show_id": 303796,
-    "tvdb_id": 469599
+    "tvdb_id": 469599,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -269640,7 +269884,13 @@
     "kitsu_id": 49503,
     "livechart_id": 12834,
     "mal_id": 59835,
-    "simkl_id": 2909168
+    "simkl_id": 2909168,
+    "imdb_id": "tt37253585",
+    "tmdb_show_id": 303870,
+    "tvdb_id": 456679,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -269800,6 +270050,7 @@
       "tvdb": 1,
       "tmdb": 1
     },
+    "imdb_id": "tt39122552",
     "tmdb_show_id": 304820,
     "tvdb_mappings": {
       "s1": ""
@@ -269962,7 +270213,12 @@
     "anisearch_id": 21016,
     "kitsu_id": 50348,
     "livechart_id": 13388,
-    "mal_id": 62931
+    "mal_id": 62931,
+    "tmdb_show_id": 305560,
+    "tvdb_id": 470381,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -270131,7 +270387,12 @@
     "kitsu_id": 50354,
     "livechart_id": 13397,
     "mal_id": 62981,
-    "simkl_id": 2941076
+    "simkl_id": 2941076,
+    "tmdb_show_id": 306121,
+    "tvdb_id": 470659,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "ONA",
@@ -270558,7 +270819,12 @@
     "kitsu_id": 49693,
     "livechart_id": 13097,
     "mal_id": 61258,
-    "simkl_id": 2965354
+    "simkl_id": 2965354,
+    "tmdb_show_id": 287048,
+    "tvdb_id": 463805,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -271593,8 +271859,7 @@
     "anisearch_id": 20969,
     "livechart_id": 13337,
     "mal_id": 62523,
-    "simkl_id": 3010580,
-    "tmdb_show_id": 301127
+    "simkl_id": 3010580
   },
   {
     "type": "TV",
@@ -330380,7 +330645,8 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 206145
+    "anilist_id": 206145,
+    "mal_id": 60588
   },
   {
     "type": "SPECIAL",
@@ -349667,7 +349933,8 @@
   },
   {
     "type": "TV",
-    "anilist_id": 209762
+    "anilist_id": 209762,
+    "mal_id": 63789
   },
   {
     "type": "SPECIAL",
@@ -361210,7 +361477,10 @@
     "imdb_id": "tt40548519",
     "mal_id": 63375,
     "tmdb_show_id": 312474,
-    "tvdb_id": 473228
+    "tvdb_id": 473228,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "SPECIAL",
@@ -362907,7 +363177,8 @@
     "anilist_id": 207782,
     "anime-planet_id": "the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-reincarnated-me",
     "livechart_id": 13522,
-    "mal_id": 63476
+    "mal_id": 63476,
+    "anidb_id": 19981
   },
   {
     "type": "TV",
@@ -420785,7 +421056,8 @@
     "anime-planet_id": "zoids-wild-senki",
     "anisearch_id": 15758,
     "livechart_id": 10147,
-    "mal_id": 42885
+    "mal_id": 42885,
+    "anidb_id": 17186
   },
   {
     "type": "TV",
