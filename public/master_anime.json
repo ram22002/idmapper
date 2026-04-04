@@ -251810,7 +251810,12 @@
     "kitsu_id": 48069,
     "livechart_id": 12367,
     "mal_id": 56876,
-    "simkl_id": 2274134
+    "simkl_id": 2274134,
+    "tmdb_show_id": 154743,
+    "tvdb_id": 414221,
+    "tvdb_mappings": {
+      "s2": ""
+    }
   },
   {
     "type": "ONA",
@@ -251874,7 +251879,12 @@
     "kitsu_id": 48138,
     "livechart_id": 12374,
     "mal_id": 56906,
-    "simkl_id": 2275410
+    "simkl_id": 2275410,
+    "tmdb_show_id": 208493,
+    "tvdb_id": 423653,
+    "tvdb_mappings": {
+      "s0": ""
+    }
   },
   {
     "type": "TV",
@@ -254015,7 +254025,12 @@
     "kitsu_id": 48410,
     "livechart_id": 12492,
     "mal_id": 57779,
-    "simkl_id": 2343824
+    "simkl_id": 2343824,
+    "tmdb_show_id": 94404,
+    "tvdb_id": 370761,
+    "tvdb_mappings": {
+      "s2": ""
+    }
   },
   {
     "type": "ONA",
@@ -259186,7 +259201,11 @@
     "mal_id": 59393,
     "simkl_id": 2524126,
     "imdb_id": "tt33086804",
-    "tmdb_show_id": 259819
+    "tmdb_show_id": 259819,
+    "tvdb_id": 452575,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
@@ -267755,6 +267774,7 @@
     "kitsu_id": 50041,
     "mal_id": 62068,
     "simkl_id": 2837598,
+    "imdb_id": "tt39229727",
     "tmdb_show_id": 296232,
     "tvdb_id": 465925,
     "tvdb_mappings": {
@@ -268887,7 +268907,12 @@
     "kitsu_id": 50155,
     "livechart_id": 13324,
     "mal_id": 62512,
-    "simkl_id": 2884092
+    "simkl_id": 2884092,
+    "tmdb_show_id": 207564,
+    "tvdb_id": 423121,
+    "tvdb_mappings": {
+      "s3": ""
+    }
   },
   {
     "type": "TV",
@@ -269212,7 +269237,12 @@
     "kitsu_id": 50187,
     "livechart_id": 12797,
     "mal_id": 62568,
-    "simkl_id": 2890416
+    "simkl_id": 2890416,
+    "tmdb_show_id": 86031,
+    "tvdb_id": 355774,
+    "tvdb_mappings": {
+      "s4": "e25-"
+    }
   },
   {
     "type": "TV",
@@ -270578,6 +270608,7 @@
     "season": {
       "tvdb": 1
     },
+    "tmdb_show_id": 316424,
     "tvdb_mappings": {
       "s1": ""
     }
@@ -363178,7 +363209,11 @@
     "anime-planet_id": "the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-reincarnated-me",
     "livechart_id": 13522,
     "mal_id": 63476,
-    "anidb_id": 19981
+    "anidb_id": 19981,
+    "tvdb_id": 473974,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "TV",
