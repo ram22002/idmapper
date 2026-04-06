@@ -88484,7 +88484,7 @@
       "tvdb": 1
     },
     "tvdb_mappings": {
-      "s1": "e1-e6"
+      "s1": ""
     }
   },
   {
@@ -252815,7 +252815,12 @@
     "kitsu_id": 48293,
     "livechart_id": 12439,
     "mal_id": 57466,
-    "simkl_id": 2316218
+    "simkl_id": 2316218,
+    "tmdb_show_id": 91768,
+    "tvdb_id": 366263,
+    "tvdb_mappings": {
+      "s1": "e37-"
+    }
   },
   {
     "anidb_id": 18303,
@@ -259273,7 +259278,7 @@
     "simkl_id": 2526390,
     "tvdb_id": 452665,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e11"
     }
   },
   {
@@ -260269,7 +260274,9 @@
     "simkl_id": 2561864,
     "tmdb_show_id": 72517,
     "tvdb_id": 329822,
-    "tvdb_mappings": {}
+    "tvdb_mappings": {
+      "s4": ""
+    }
   },
   {
     "type": "TV",
@@ -262000,9 +262007,7 @@
     "season": {
       "tvdb": 1
     },
-    "tvdb_mappings": {
-      "s1": "e7"
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "TV",
@@ -262391,7 +262396,7 @@
     },
     "tmdb_show_id": 278043,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e12"
     }
   },
   {
@@ -265282,7 +265287,7 @@
     "tmdb_show_id": 65942,
     "tvdb_id": 305089,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e19"
     }
   },
   {
@@ -265722,7 +265727,7 @@
     "tmdb_show_id": 286487,
     "tvdb_id": 461487,
     "tvdb_mappings": {
-      "s1": ""
+      "s1": "e1-e13"
     }
   },
   {
@@ -266481,9 +266486,7 @@
     "simkl_id": 2796460,
     "tmdb_show_id": 301747,
     "tvdb_id": 469213,
-    "tvdb_mappings": {
-      "s1": ""
-    }
+    "tvdb_mappings": {}
   },
   {
     "type": "ONA",
@@ -277992,7 +277995,8 @@
   {
     "type": "TV",
     "anilist_id": 10632,
-    "kitsu_id": 6274
+    "kitsu_id": 6274,
+    "mal_id": 63515
   },
   {
     "type": "SPECIAL",
@@ -278236,7 +278240,8 @@
   },
   {
     "type": "ONA",
-    "anilist_id": 187596
+    "anilist_id": 187596,
+    "mal_id": 63858
   },
   {
     "type": "SPECIAL",
@@ -296391,7 +296396,11 @@
     "livechart_id": 13534,
     "mal_id": 63572,
     "simkl_id": 3034612,
-    "anidb_id": 19912
+    "anidb_id": 19912,
+    "tvdb_id": 474691,
+    "tvdb_mappings": {
+      "s1": ""
+    }
   },
   {
     "type": "SPECIAL",
@@ -316163,7 +316172,8 @@
     "anime-planet_id": "hana-kimi-season-2",
     "kitsu_id": 50613,
     "livechart_id": 13564,
-    "mal_id": 63780
+    "mal_id": 63780,
+    "anidb_id": 19961
   },
   {
     "type": "TV",
@@ -345185,6 +345195,11 @@
     "anilist_id": 166476,
     "anime-planet_id": "love-live-nijigasaki-high-school-idol-club-next-sky-movie-1",
     "kitsu_id": 47651,
+    "anidb_id": 18079,
+    "mal_id": [
+      55748,
+      60159
+    ],
     "tvdb_id": 388317,
     "tvdb_mappings": {
       "s0": "e7"
@@ -350330,7 +350345,8 @@
     "anime-planet_id": "medalist-movie",
     "kitsu_id": 50482,
     "livechart_id": 13489,
-    "mal_id": 63326
+    "mal_id": 63326,
+    "anidb_id": 19843
   },
   {
     "type": "SPECIAL",
@@ -360294,9 +360310,16 @@
     "anime-planet_id": "initial-d-legend-1-awakening",
     "kitsu_id": 7906,
     "livechart_id": 294,
-    "mal_id": 19613,
+    "mal_id": [
+      19613,
+      28881,
+      30952,
+      50846
+    ],
+    "anidb_id": 9987,
     "imdb_id": "tt3971764",
     "tmdb_movie_id": 271709,
+    "tmdb_show_id": 40424,
     "tvdb_id": 70900,
     "tvdb_mappings": {
       "s0": "e6"
@@ -367688,9 +367711,16 @@
     "anime-planet_id": "overlord-the-undead-king",
     "kitsu_id": 12584,
     "livechart_id": 2355,
-    "mal_id": 34161,
+    "mal_id": [
+      34161,
+      34428,
+      36497,
+      36683
+    ],
+    "anidb_id": 12439,
     "imdb_id": "tt6634906",
     "tmdb_movie_id": 477447,
+    "tmdb_show_id": 64196,
     "tvdb_id": 294002,
     "tvdb_mappings": {
       "s0": "e10"
