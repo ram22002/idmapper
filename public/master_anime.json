@@ -73023,7 +73023,7 @@
     "animenewsnetwork_id": 6860,
     "anime-planet_id": "fist-of-the-blue-sky",
     "anisearch_id": 3874,
-    "imdb_id": "tt0884847",
+    "imdb_id": "tt8390536",
     "kitsu_id": 1382,
     "livechart_id": 5936,
     "mal_id": [
@@ -73296,10 +73296,6 @@
     "animenewsnetwork_id": 7031,
     "anime-planet_id": "rozen-maiden-ouverture",
     "anisearch_id": 3948,
-    "imdb_id": [
-      "tt0936320",
-      "tt0936323"
-    ],
     "kitsu_id": 1540,
     "livechart_id": 3293,
     "mal_id": 1719,
@@ -73310,6 +73306,10 @@
       "tvdb": 0,
       "tmdb": 0
     },
+    "imdb_id": [
+      "tt0936320",
+      "tt0936323"
+    ],
     "tmdb_show_id": 42828,
     "tvdb_mappings": {
       "s0": "e2-e3"
@@ -75420,7 +75420,6 @@
     "anidb_id": 4932,
     "animecountdown_id": 39881,
     "animenewsnetwork_id": 7472,
-    "imdb_id": "tt1155650,tt1155651,tt1155652,tt1233474,tt1278060,tt1343089,tt1345776",
     "simkl_id": 39881,
     "themoviedb_id": 97825,
     "tvdb_id": 82099,
@@ -88489,9 +88488,11 @@
     "animenewsnetwork_id": 10213,
     "anime-planet_id": "gakkou-no-yuurei",
     "anisearch_id": 5036,
+    "imdb_id": "tt28761994",
     "kitsu_id": 9825,
     "mal_id": 20353,
     "simkl_id": 1212321,
+    "themoviedb_id": 112625,
     "tvdb_id": 456511,
     "season": {
       "tvdb": 1
@@ -93183,6 +93184,23 @@
     "animenewsnetwork_id": 10806,
     "anime-planet_id": "mobile-suit-gundam-unicorn",
     "anisearch_id": 5404,
+    "kitsu_id": 4525,
+    "livechart_id": 1800,
+    "mal_id": [
+      6336,
+      23943,
+      24371,
+      38739,
+      42380,
+      50084
+    ],
+    "simkl_id": 38825,
+    "themoviedb_id": 45500,
+    "tvdb_id": 403849,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
     "imdb_id": [
       "tt15516816",
       "tt15607918",
@@ -93201,23 +93219,6 @@
       "tt9044270",
       "tt9044272"
     ],
-    "kitsu_id": 4525,
-    "livechart_id": 1800,
-    "mal_id": [
-      6336,
-      23943,
-      24371,
-      38739,
-      42380,
-      50084
-    ],
-    "simkl_id": 38825,
-    "themoviedb_id": 45500,
-    "tvdb_id": 403849,
-    "season": {
-      "tvdb": 1,
-      "tmdb": 1
-    },
     "tmdb_show_id": 45500,
     "tvdb_mappings": {
       "s1": ""
@@ -100542,7 +100543,7 @@
     "anidb_id": 7103,
     "animecountdown_id": 41179,
     "anisearch_id": 5475,
-    "imdb_id": "tt1663145,tt1679583,tt1726641,tt1753855,tt1809274,tt1865375",
+    "imdb_id": "tt0025929",
     "simkl_id": 41179,
     "themoviedb_id": 44163,
     "tvdb_id": 179791,
@@ -105066,7 +105067,6 @@
     "anidb_id": 7439,
     "animecountdown_id": 36891,
     "anisearch_id": 6110,
-    "imdb_id": "tt1754177,tt2048804,tt2423504",
     "simkl_id": 36891
   },
   {
@@ -106064,7 +106064,6 @@
     "anidb_id": 7507,
     "animecountdown_id": 36945,
     "anisearch_id": 6228,
-    "imdb_id": "tt1686865,tt2936864",
     "simkl_id": 36945
   },
   {
@@ -108753,10 +108752,6 @@
     "animenewsnetwork_id": 720,
     "anime-planet_id": "project-a-ko-uncivil-wars",
     "anisearch_id": 4478,
-    "imdb_id": [
-      "tt0100421",
-      "tt0100422"
-    ],
     "kitsu_id": 1167,
     "livechart_id": 12017,
     "mal_id": 1295,
@@ -108767,6 +108762,10 @@
       "tvdb": 1,
       "tmdb": 1
     },
+    "imdb_id": [
+      "tt0100421",
+      "tt0100422"
+    ],
     "tmdb_show_id": 87054,
     "tvdb_mappings": {
       "s1": "e5-e6"
@@ -112706,7 +112705,7 @@
     "anidb_id": 7991,
     "animecountdown_id": 37137,
     "anisearch_id": 6574,
-    "imdb_id": "tt2210479,tt2358911,tt2358913",
+    "imdb_id": "tt2606108",
     "simkl_id": 37137,
     "themoviedb_id": 66053,
     "tvdb_id": 307111,
@@ -117224,7 +117223,7 @@
     "animecountdown_id": 40983,
     "animenewsnetwork_id": 14074,
     "anisearch_id": 6976,
-    "imdb_id": "tt4232272,tt6302292",
+    "imdb_id": "tt0053473",
     "simkl_id": 40983,
     "themoviedb_id": 45348,
     "tvdb_id": 245451,
@@ -117780,8 +117779,9 @@
     "anidb_id": 8357,
     "animecountdown_id": 36162,
     "anisearch_id": 6334,
-    "imdb_id": "tt3138698,tt5084196,tt5084198",
+    "imdb_id": "tt1480925",
     "simkl_id": 36162,
+    "themoviedb_id": 46195,
     "tvdb_id": 102261,
     "season": {
       "tvdb": 0
@@ -119937,14 +119937,6 @@
     "animenewsnetwork_id": 13105,
     "anime-planet_id": "mobile-suit-gundam-the-origin",
     "anisearch_id": 7192,
-    "imdb_id": [
-      "tt4483100",
-      "tt5377654",
-      "tt5871184",
-      "tt6296148",
-      "tt7303948",
-      "tt8742774"
-    ],
     "livechart_id": 477,
     "mal_id": 10937,
     "simkl_id": 41581,
@@ -119954,6 +119946,14 @@
       "tvdb": 0,
       "tmdb": 0
     },
+    "imdb_id": [
+      "tt4483100",
+      "tt5377654",
+      "tt5871184",
+      "tt6296148",
+      "tt7303948",
+      "tt8742774"
+    ],
     "tmdb_show_id": 88865,
     "tvdb_mappings": {
       "s0": ""
@@ -120459,10 +120459,6 @@
     "animecountdown_id": 37303,
     "anime-planet_id": "dramatic-memory-honoo-no-alpenrose",
     "anisearch_id": 7346,
-    "imdb_id": [
-      "tt21628374",
-      "tt21628398"
-    ],
     "kitsu_id": 6460,
     "mal_id": 11101,
     "simkl_id": 37303,
@@ -120472,6 +120468,10 @@
       "tvdb": 0,
       "tmdb": 0
     },
+    "imdb_id": [
+      "tt21628374",
+      "tt21628398"
+    ],
     "tmdb_show_id": 13685,
     "tvdb_mappings": {
       "s0": ""
@@ -123482,7 +123482,7 @@
     "type": "MOVIE",
     "anidb_id": 8778,
     "animecountdown_id": 38910,
-    "imdb_id": "tt2205948,tt2194724,tt2457282",
+    "imdb_id": "tt0485513",
     "simkl_id": 38910,
     "themoviedb_id": 39218,
     "tvdb_id": 219181,
@@ -130865,8 +130865,9 @@
     "anidb_id": 9299,
     "animecountdown_id": 40372,
     "anisearch_id": 7939,
-    "imdb_id": "tt3198652,tt3898504,tt4331400,tt5463052",
+    "imdb_id": "tt2387612",
     "simkl_id": 40372,
+    "themoviedb_id": 46388,
     "tvdb_id": 252232,
     "season": {
       "tvdb": 0
@@ -136105,7 +136106,6 @@
     "animecountdown_id": 43099,
     "anime-planet_id": "ghost-in-the-shell-arise",
     "anisearch_id": 8303,
-    "imdb_id": "tt2636124,tt3017864,tt3579524,tt4016942",
     "simkl_id": 43099,
     "themoviedb_id": 62070,
     "tvdb_id": 293491,
@@ -143825,7 +143825,6 @@
     "anidb_id": 10240,
     "animecountdown_id": 44624,
     "anisearch_id": 9268,
-    "imdb_id": "tt7230298,tt17007782",
     "simkl_id": 44624
   },
   {
@@ -148343,7 +148342,7 @@
     "anidb_id": 10583,
     "animecountdown_id": 49394,
     "anisearch_id": 9587,
-    "imdb_id": "tt3646944,tt3646946",
+    "imdb_id": "tt0307901",
     "simkl_id": 49394,
     "themoviedb_id": 1429,
     "tvdb_id": 267440,
@@ -150230,7 +150229,7 @@
     "type": "MOVIE",
     "anidb_id": 10715,
     "anisearch_id": 9798,
-    "imdb_id": "tt4219304,tt5332274",
+    "imdb_id": "tt0478197",
     "themoviedb_id": 57406,
     "tvdb_id": 272317,
     "season": {
@@ -150857,7 +150856,6 @@
     "anidb_id": 10755,
     "animecountdown_id": 52810,
     "anisearch_id": 9744,
-    "imdb_id": "tt4054952,tt8091892,tt8092118",
     "simkl_id": 52810
   },
   {
@@ -151003,7 +151001,7 @@
     "anidb_id": 10764,
     "animecountdown_id": 52950,
     "anisearch_id": 9754,
-    "imdb_id": "tt4307880,tt5216534,tt5468014,tt5468016,tt5468018,tt5468022",
+    "imdb_id": "tt0961148",
     "simkl_id": 52950,
     "themoviedb_id": 118687,
     "tvdb_id": 290290,
@@ -155239,7 +155237,6 @@
     "anidb_id": 11041,
     "animecountdown_id": 465242,
     "anisearch_id": 10156,
-    "imdb_id": "tt4637028,tt4641286,tt4643142",
     "simkl_id": 465242
   },
   {
@@ -158447,7 +158444,7 @@
     "anidb_id": 11265,
     "animecountdown_id": 499134,
     "anisearch_id": 10462,
-    "imdb_id": "tt5234428,tt5234458,tt5234462",
+    "imdb_id": "tt0301730",
     "simkl_id": 499134,
     "themoviedb_id": 65292,
     "tvdb_id": 300835,
@@ -173546,7 +173543,7 @@
     "anidb_id": 12332,
     "animecountdown_id": 609041,
     "anisearch_id": 12307,
-    "imdb_id": "tt6799508,tt6799518",
+    "imdb_id": "",
     "simkl_id": 609041,
     "themoviedb_id": 61456,
     "tvdb_id": 270065,
@@ -173863,7 +173860,7 @@
     "anidb_id": 12361,
     "animecountdown_id": 612371,
     "anisearch_id": 11767,
-    "imdb_id": "tt7833606,tt7834494,tt12286898,tt28821523",
+    "imdb_id": "tt0088334",
     "simkl_id": 612371,
     "themoviedb_id": 43967,
     "tvdb_id": 262098,
@@ -175524,15 +175521,15 @@
     "animecountdown_id": 626757,
     "anime-planet_id": "the-prince-of-tennis-best-games",
     "anisearch_id": 13407,
+    "livechart_id": 2374,
+    "mal_id": 36952,
+    "simkl_id": 626757,
     "imdb_id": [
       "tt10276074",
       "tt11575566",
       "tt22007664",
       "tt9108390"
-    ],
-    "livechart_id": 2374,
-    "mal_id": 36952,
-    "simkl_id": 626757
+    ]
   },
   {
     "type": "TV",
@@ -175734,7 +175731,6 @@
     "animecountdown_id": 628537,
     "animenewsnetwork_id": 19256,
     "anisearch_id": 11966,
-    "imdb_id": "tt6728412,tt6903382,tt7092940",
     "simkl_id": 628537,
     "themoviedb_id": 71493,
     "tvdb_id": 284263,
@@ -182199,7 +182195,6 @@
     "animecountdown_id": 669499,
     "animenewsnetwork_id": 19907,
     "anisearch_id": 12312,
-    "imdb_id": "tt7480958,tt9266078,tt11951334",
     "simkl_id": 669499
   },
   {
@@ -183838,7 +183833,7 @@
     "type": "MOVIE",
     "anidb_id": 13108,
     "anisearch_id": 14588,
-    "imdb_id": "tt11410450,tt11433900,tt14446300,tt18973304,tt18973450",
+    "imdb_id": "tt0080330",
     "themoviedb_id": 61414,
     "tvdb_id": 283929,
     "season": {
@@ -195019,7 +195014,7 @@
     "animecountdown_id": 778375,
     "animenewsnetwork_id": 21547,
     "anisearch_id": 13441,
-    "imdb_id": "tt10443844,tt11078434,tt11078522",
+    "imdb_id": "tt0029608",
     "simkl_id": 778375,
     "themoviedb_id": 43865,
     "tvdb_id": 262090,
@@ -195745,8 +195740,9 @@
     "anidb_id": 13941,
     "animecountdown_id": 784549,
     "anisearch_id": 13491,
-    "imdb_id": "tt10068158,tt10068544",
+    "imdb_id": "tt7222086",
     "simkl_id": 784549,
+    "themoviedb_id": 72636,
     "tvdb_id": 326109,
     "season": {
       "tvdb": 0
@@ -197550,8 +197546,9 @@
     "animecountdown_id": 812917,
     "animenewsnetwork_id": 23071,
     "anisearch_id": 13597,
-    "imdb_id": "tt8354164,tt14031960,tt23638846",
+    "imdb_id": "tt6692956",
     "simkl_id": 812917,
+    "themoviedb_id": 72515,
     "tvdb_id": 328827,
     "season": {
       "tvdb": 0
@@ -200037,8 +200034,9 @@
     "animecountdown_id": 868795,
     "animenewsnetwork_id": 22020,
     "anisearch_id": 13775,
-    "imdb_id": "tt14691710,tt13997358",
+    "imdb_id": "tt9525238",
     "simkl_id": 868795,
+    "themoviedb_id": 90677,
     "tvdb_id": 353666,
     "season": {
       "tvdb": 0
@@ -202403,7 +202401,6 @@
     "animecountdown_id": 919283,
     "animenewsnetwork_id": 24331,
     "anisearch_id": 13918,
-    "imdb_id": "tt14531302,tt19849494",
     "simkl_id": 919283
   },
   {
@@ -212312,7 +212309,7 @@
     "animecountdown_id": 1168961,
     "animenewsnetwork_id": 23706,
     "anisearch_id": 14630,
-    "imdb_id": "tt12350118,tt13308788",
+    "imdb_id": "tt0274636",
     "simkl_id": 1168961,
     "themoviedb_id": 46004,
     "tvdb_id": 264663,
@@ -226565,7 +226562,6 @@
     "anidb_id": 16180,
     "animecountdown_id": 1582479,
     "anisearch_id": 16120,
-    "imdb_id": "tt14702778,tt27272779",
     "mal_id": 48624,
     "simkl_id": 1582479
   },
@@ -234677,9 +234673,10 @@
     "anidb_id": 16963,
     "animecountdown_id": 1771537,
     "anisearch_id": 16770,
-    "imdb_id": "tt17677744,tt25010142",
+    "imdb_id": "tt3909224",
     "livechart_id": 10878,
     "simkl_id": 1771537,
+    "themoviedb_id": 62104,
     "tvdb_id": 284131,
     "season": {
       "tvdb": 0
@@ -238440,14 +238437,14 @@
     "animenewsnetwork_id": 25464,
     "anime-planet_id": "dead-dead-demons-dededede-destruction-movie-1",
     "anisearch_id": 17219,
-    "imdb_id": [
-      "tt28813303",
-      "tt28813376"
-    ],
     "kitsu_id": 45989,
     "livechart_id": 11149,
     "mal_id": 51358,
     "simkl_id": 1875204,
+    "imdb_id": [
+      "tt28813303",
+      "tt28813376"
+    ],
     "tmdb_movie_id": 1172228,
     "tvdb_id": 418123,
     "tvdb_mappings": {
@@ -239545,7 +239542,6 @@
     "animecountdown_id": 1898940,
     "animenewsnetwork_id": 25629,
     "anisearch_id": 17336,
-    "imdb_id": "tt19861160,tt28284638",
     "mal_id": 51716,
     "simkl_id": 1898940
   },
@@ -244723,10 +244719,17 @@
     "animecountdown_id": 2048076,
     "anime-planet_id": "hidarikiki-no-eren",
     "anisearch_id": 17926,
+    "imdb_id": "tt39122591",
     "kitsu_id": 46806,
     "livechart_id": 11690,
     "mal_id": 53732,
-    "simkl_id": 2048076
+    "simkl_id": 2048076,
+    "themoviedb_id": 305567,
+    "tvdb_id": 468660,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "ONA",
@@ -257246,10 +257249,17 @@
     "animecountdown_id": 2461048,
     "anime-planet_id": "kujima-why-sing-when-you-can-warble",
     "anisearch_id": 19290,
+    "imdb_id": "tt39122722",
     "kitsu_id": 48845,
     "livechart_id": 12082,
     "mal_id": 58832,
-    "simkl_id": 2461048
+    "simkl_id": 2461048,
+    "themoviedb_id": 283888,
+    "tvdb_id": 449913,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "ONA",
@@ -257428,10 +257438,17 @@
     "animenewsnetwork_id": 32738,
     "anime-planet_id": "ace-of-the-diamond-act-ii-2nd-season",
     "anisearch_id": 19291,
+    "imdb_id": "tt3105422",
     "kitsu_id": 48878,
     "livechart_id": 12666,
     "mal_id": 58877,
-    "simkl_id": 2782042
+    "simkl_id": 2782042,
+    "themoviedb_id": 60761,
+    "tvdb_id": 273005,
+    "season": {
+      "tvdb": 4,
+      "tmdb": 4
+    }
   },
   {
     "type": "TV",
@@ -262184,9 +262201,11 @@
     "anilist_id": 188040,
     "animecountdown_id": 2632554,
     "anime-planet_id": "shin-gakkou-no-yuurei",
+    "imdb_id": "tt28761994",
     "kitsu_id": 40696,
     "mal_id": 35121,
     "simkl_id": 2632554,
+    "themoviedb_id": 112625,
     "tvdb_id": 456511,
     "season": {
       "tvdb": 1
@@ -265606,7 +265625,7 @@
     "themoviedb_id": 65942,
     "tvdb_id": 305089,
     "season": {
-      "tvdb": 1,
+      "tvdb": 4,
       "tmdb": 1
     },
     "tmdb_show_id": 65942,
@@ -267561,10 +267580,17 @@
     "animenewsnetwork_id": 36798,
     "anime-planet_id": "the-most-heretical-last-boss-queen-from-villainess-to-savior-2nd-season",
     "anisearch_id": 20689,
+    "imdb_id": "tt23132598",
     "kitsu_id": 50073,
     "livechart_id": 13214,
     "mal_id": 61931,
-    "simkl_id": 2825652
+    "simkl_id": 2825652,
+    "themoviedb_id": 213326,
+    "tvdb_id": 426528,
+    "season": {
+      "tvdb": 2,
+      "tmdb": 2
+    }
   },
   {
     "type": "ONA",
@@ -269097,6 +269123,7 @@
     "animenewsnetwork_id": 37722,
     "anime-planet_id": "kill-blue",
     "anisearch_id": 20865,
+    "imdb_id": "tt39443399",
     "kitsu_id": 50128,
     "livechart_id": 13301,
     "mal_id": 62391,
