@@ -35404,10 +35404,17 @@
     "animenewsnetwork_id": 1075,
     "anime-planet_id": "kousoku-denjin-albegus",
     "anisearch_id": 2114,
+    "imdb_id": "tt0159887",
     "kitsu_id": 4325,
     "livechart_id": 11968,
     "mal_id": 5891,
-    "simkl_id": 36640
+    "simkl_id": 36640,
+    "themoviedb_id": 19412,
+    "tvdb_id": 265645,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -43342,6 +43349,7 @@
     "animenewsnetwork_id": 1081,
     "anime-planet_id": "seishun-anime-zenshuu",
     "anisearch_id": 632,
+    "imdb_id": "tt0294182",
     "kitsu_id": 3762,
     "livechart_id": 12570,
     "mal_id": [
@@ -43349,7 +43357,12 @@
       32897
     ],
     "simkl_id": 40689,
-    "imdb_id": "tt0294182",
+    "themoviedb_id": 22311,
+    "tvdb_id": 265556,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
     "tmdb_show_id": 22311
   },
   {
@@ -54324,12 +54337,17 @@
     "animenewsnetwork_id": 2003,
     "anime-planet_id": "watashi-to-watashi-futari-no-lotte",
     "anisearch_id": 3106,
+    "imdb_id": "tt16749374",
     "kitsu_id": 3198,
     "mal_id": 3691,
     "simkl_id": 36109,
-    "imdb_id": "tt16749374",
-    "tmdb_show_id": 28566,
+    "themoviedb_id": 28566,
     "tvdb_id": 378378,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 28566,
     "tvdb_mappings": {
       "s1": "e1-e29"
     }
@@ -69269,6 +69287,11 @@
     "kitsu_id": 5484,
     "mal_id": 8765,
     "simkl_id": 40475,
+    "themoviedb_id": 84259,
+    "tvdb_id": 355772,
+    "season": {
+      "tvdb": 1
+    },
     "imdb_id": "tt15280328"
   },
   {
@@ -77054,7 +77077,13 @@
     "anisearch_id": 4337,
     "kitsu_id": 3950,
     "mal_id": 5151,
-    "simkl_id": 434892
+    "simkl_id": 434892,
+    "themoviedb_id": 220735,
+    "tvdb_id": 432609,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "OVA",
@@ -97618,9 +97647,15 @@
     "animecountdown_id": 40936,
     "anime-planet_id": "perrine-monogatari-specials",
     "anisearch_id": 6136,
+    "imdb_id": "tt0168362",
     "kitsu_id": 7433,
     "mal_id": 16460,
-    "simkl_id": 40936
+    "simkl_id": 40936,
+    "themoviedb_id": 43951,
+    "tvdb_id": 129741,
+    "season": {
+      "tvdb": 0
+    }
   },
   {
     "type": "SPECIAL",
@@ -97732,10 +97767,16 @@
     "animecountdown_id": 1572097,
     "anime-planet_id": "sekai-meisaku-gekijou-kanketsu-ban-peter-pan-no-bouken",
     "anisearch_id": 6077,
+    "imdb_id": "tt0168361",
     "kitsu_id": 8617,
     "livechart_id": 12132,
     "mal_id": 23739,
-    "simkl_id": 1572097
+    "simkl_id": 1572097,
+    "themoviedb_id": 14578,
+    "tvdb_id": 106121,
+    "season": {
+      "tvdb": 0
+    }
   },
   {
     "type": "SPECIAL",
@@ -101500,7 +101541,13 @@
     "anisearch_id": 6167,
     "kitsu_id": 5517,
     "mal_id": 8883,
-    "simkl_id": 40849
+    "simkl_id": 40849,
+    "themoviedb_id": 285901,
+    "tvdb_id": 461375,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -102267,7 +102314,13 @@
     "anisearch_id": 6213,
     "kitsu_id": 5395,
     "livechart_id": 3931,
-    "mal_id": 8577
+    "mal_id": 8577,
+    "themoviedb_id": 73108,
+    "tvdb_id": 467259,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "SPECIAL",
@@ -121408,7 +121461,12 @@
     "livechart_id": 5034,
     "mal_id": 12695,
     "simkl_id": 601735,
+    "themoviedb_id": 121536,
     "tvdb_id": 318189,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
     "tvdb_mappings": {
       "s1": "e1-e2"
     }
@@ -192210,7 +192268,13 @@
     "type": "OVA",
     "anidb_id": 14085,
     "animecountdown_id": 822327,
-    "simkl_id": 822327
+    "simkl_id": 822327,
+    "themoviedb_id": 76757,
+    "tvdb_id": 338455,
+    "season": {
+      "tvdb": 0,
+      "tmdb": 0
+    }
   },
   {
     "type": "ONA",
@@ -198789,6 +198853,7 @@
     "animenewsnetwork_id": 23494,
     "anime-planet_id": "umayon",
     "anisearch_id": 14103,
+    "imdb_id": "tt12675742",
     "kitsu_id": 42034,
     "livechart_id": 8674,
     "mal_id": [
@@ -198796,9 +198861,13 @@
       52751
     ],
     "simkl_id": 990907,
-    "imdb_id": "tt12675742",
-    "tmdb_show_id": 101668,
+    "themoviedb_id": 101668,
     "tvdb_id": 384778,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
+    "tmdb_show_id": 101668,
     "tvdb_mappings": {
       "s1": "e1-e12"
     }
@@ -234674,9 +234743,12 @@
       61202
     ],
     "simkl_id": 1934576,
-    "themoviedb_id": 989730,
-    "tmdb_movie_id": 989730,
+    "themoviedb_id": 16660,
     "tvdb_id": 80470,
+    "season": {
+      "tvdb": 0
+    },
+    "tmdb_movie_id": 989730,
     "tvdb_mappings": {
       "s0": "e4"
     }
@@ -239830,7 +239902,13 @@
     "anidb_id": 17822,
     "animecountdown_id": 2076798,
     "anisearch_id": 18125,
-    "simkl_id": 2076798
+    "simkl_id": 2076798,
+    "themoviedb_id": 290837,
+    "tvdb_id": 469571,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -245066,10 +245144,17 @@
     "animecountdown_id": 2254562,
     "anime-planet_id": "fist-of-the-north-star-2026",
     "anisearch_id": 18686,
+    "imdb_id": "tt29106483",
     "kitsu_id": 47934,
     "livechart_id": 12325,
     "mal_id": 56646,
-    "simkl_id": 2254562
+    "simkl_id": 2254562,
+    "themoviedb_id": 295357,
+    "tvdb_id": 465216,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "TV",
@@ -255523,9 +255608,16 @@
     "animenewsnetwork_id": 33781,
     "anime-planet_id": "rilakkuma",
     "anisearch_id": 19730,
+    "imdb_id": "tt41448834",
     "livechart_id": 12891,
     "mal_id": 60153,
-    "simkl_id": 2613906
+    "simkl_id": 2613906,
+    "themoviedb_id": 299144,
+    "tvdb_id": 472971,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    }
   },
   {
     "type": "SPECIAL",
@@ -258909,10 +259001,17 @@
     "animecountdown_id": 2747924,
     "animenewsnetwork_id": 34032,
     "anisearch_id": 20476,
+    "imdb_id": "tt32158870",
     "kitsu_id": 49353,
     "livechart_id": 12926,
     "mal_id": 61092,
-    "simkl_id": 2747924
+    "simkl_id": 2747924,
+    "themoviedb_id": 245204,
+    "tvdb_id": 445261,
+    "season": {
+      "tvdb": 2,
+      "tmdb": 2
+    }
   },
   {
     "type": "TV",
@@ -259219,6 +259318,7 @@
     "animecountdown_id": 2735462,
     "anime-planet_id": "though-i-am-an-inept-villainess-tale-of-the-butterfly-rat-body-swap-in-the-maiden-court",
     "anisearch_id": 20297,
+    "imdb_id": "tt41293157",
     "kitsu_id": 49689,
     "livechart_id": 13095,
     "mal_id": 61240,
@@ -262045,6 +262145,7 @@
     "animenewsnetwork_id": 37027,
     "anime-planet_id": "grow-up-show-himawari-no-circus-dan",
     "anisearch_id": 20792,
+    "imdb_id": "tt41047955",
     "livechart_id": 13244,
     "mal_id": 62051,
     "simkl_id": 2833328,
@@ -263014,7 +263115,12 @@
     "livechart_id": 13055,
     "mal_id": 58953,
     "simkl_id": 2874158,
+    "themoviedb_id": 221301,
     "tvdb_id": 431703,
+    "season": {
+      "tvdb": 1,
+      "tmdb": 1
+    },
     "tvdb_mappings": {
       "s1": "e5-e8"
     }
@@ -263466,6 +263572,7 @@
     "animenewsnetwork_id": 37858,
     "anime-planet_id": "hanaori-san-wa-tensei-shite-mo-kenka-ga-shitai",
     "anisearch_id": 20895,
+    "imdb_id": "tt41276828",
     "kitsu_id": 50179,
     "livechart_id": 13329,
     "mal_id": 62535,
@@ -266095,6 +266202,7 @@
     "anilist_id": 206521,
     "anime-planet_id": "world-is-dancing",
     "anisearch_id": 21173,
+    "imdb_id": "tt41279522",
     "livechart_id": 13491,
     "mal_id": 63347,
     "themoviedb_id": 312020,
@@ -266550,6 +266658,7 @@
     "animecountdown_id": 3021646,
     "anime-planet_id": "red-river",
     "anisearch_id": 21263,
+    "imdb_id": "tt41278592",
     "kitsu_id": 50562,
     "livechart_id": 13523,
     "mal_id": 63489,
