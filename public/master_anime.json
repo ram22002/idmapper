@@ -209213,7 +209213,7 @@
     "anime-planet_id": "last-period-the-journey-to-the-end-of-the-despair",
     "anisearch_id": 13319,
     "imdb_id": [
-      ""
+      "tt31180254"
     ],
     "kitsu_id": 41131,
     "livechart_id": 3069,
@@ -278374,7 +278374,10 @@
     "tvdb_id": 431162,
     "season": {
       "tvdb": 2,
-      "tmdb": 2
+      "tmdb": 1
+    },
+    "episode_offset": {
+      "tmdb": 24
     },
     "tmdb_mappings": {
       "s1": "e25-e48"
@@ -290292,7 +290295,7 @@
     "anime-planet_id": "the-ogres-bride",
     "anisearch_id": 20646,
     "imdb_id": [
-      "tt39112665"
+      "tt39113208"
     ],
     "kitsu_id": 49978,
     "livechart_id": 13188,
@@ -291108,11 +291111,22 @@
     "animenewsnetwork_id": 37932,
     "anime-planet_id": "the-apothecary-diaries-3rd-season",
     "anisearch_id": 20704,
+    "imdb_id": "tt26743760",
     "kitsu_id": 50021,
     "livechart_id": 13226,
     "mal_id": 61987,
     "simkl_id": 2909052,
-    "imdb_id": "tt26743760"
+    "themoviedb_id": {
+      "tv": 220542
+    },
+    "tvdb_id": 431162,
+    "season": {
+      "tvdb": 3,
+      "tmdb": 1
+    },
+    "episode_offset": {
+      "tmdb": 48
+    }
   },
   {
     "type": "ONA",
@@ -293541,6 +293555,9 @@
     "animenewsnetwork_id": 37888,
     "anime-planet_id": "tetsuryou-meet-with-tetsudou-musume",
     "anisearch_id": 20961,
+    "imdb_id": [
+      "tt43691398"
+    ],
     "kitsu_id": 50217,
     "livechart_id": 13350,
     "mal_id": 62615,
@@ -293983,7 +294000,21 @@
   {
     "type": "TV",
     "anidb_id": 19671,
-    "anisearch_id": 20989
+    "anisearch_id": 20989,
+    "imdb_id": [
+      "tt26743760"
+    ],
+    "themoviedb_id": {
+      "tv": 220542
+    },
+    "tvdb_id": 431162,
+    "season": {
+      "tvdb": 4,
+      "tmdb": 1
+    },
+    "episode_offset": {
+      "tmdb": 72
+    }
   },
   {
     "type": "SPECIAL",
@@ -296918,6 +296949,9 @@
     "animecountdown_id": 3046168,
     "animenewsnetwork_id": 38661,
     "anime-planet_id": "so-whats-wrong-with-getting-reborn-as-a-goblin",
+    "imdb_id": [
+      "tt43691383"
+    ],
     "kitsu_id": 50607,
     "livechart_id": 13548,
     "mal_id": 63712,
@@ -297038,9 +297072,15 @@
     "animecountdown_id": 3054044,
     "animenewsnetwork_id": 38726,
     "anime-planet_id": "tank-chair",
+    "imdb_id": [
+      "tt43691394"
+    ],
     "livechart_id": 13556,
     "mal_id": 63751,
     "simkl_id": 3054044,
+    "themoviedb_id": {
+      "tv": 320377
+    },
     "tvdb_id": 475617,
     "season": {
       "tvdb": 1
@@ -297049,6 +297089,9 @@
   {
     "type": "TV",
     "anidb_id": 19953,
+    "themoviedb_id": {
+      "tv": 329096
+    },
     "tvdb_id": 475628,
     "season": {
       "tvdb": 1
@@ -297229,7 +297272,22 @@
   {
     "type": "TV",
     "anidb_id": 19975,
-    "mal_id": 63824
+    "imdb_id": [
+      "tt12343534"
+    ],
+    "mal_id": 63824,
+    "themoviedb_id": {
+      "tv": 95479
+    },
+    "tvdb_id": 377543,
+    "season": {
+      "tvdb": 3,
+      "tmdb": 1
+    },
+    "episode_offset": {
+      "tvdb": 12,
+      "tmdb": 59
+    }
   },
   {
     "type": "TV",
@@ -297299,7 +297357,10 @@
     "tvdb_id": 457078,
     "season": {
       "tvdb": 2,
-      "tmdb": 2
+      "tmdb": 1
+    },
+    "episode_offset": {
+      "tmdb": 12
     }
   },
   {
